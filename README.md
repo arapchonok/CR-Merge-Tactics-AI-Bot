@@ -50,4 +50,4 @@ Tests that need game recordings are skipped. Speed tests can fail on a busy comp
 
 ## License
 
-The code is MIT. Game names and images belong to Supercell and are not covered by it. This project is unofficial and not endorsed by Supercell. Unit statistics come from mergetactics.gg.
+The code is MIT. Game names and images belong to Supercell and are not covered by it. This project is unofficial and not endorsed by Supercell. Unit statistics come from mergetactics.gg (thx!)
