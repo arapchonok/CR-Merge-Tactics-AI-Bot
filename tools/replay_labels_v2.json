@@ -1,0 +1,1534 @@
+{
+  "previous_sha256": "9ee84742102f3ca10d065835cbce341c7d5a7c2beecbccd5093542ad24537402",
+  "rejected": {
+    "session_rec22/10/4": {
+      "after": {
+        "file": "frames/f3796_m10_r5_deploy.jpg",
+        "line": 5676,
+        "sha256": "54e342178f40bce88271935e85a0cac12ff2c506d205cc1fa37c63703f069f70"
+      },
+      "frame": {
+        "file": "frames/f3781_m10_r4_battle_start.jpg",
+        "line": 5658,
+        "sha256": "519139a142468823826dd6c4a2333df2c7b39c7710fe475d19958be0e8baccea"
+      },
+      "reason": "Target eliminated; no numeric after HP."
+    },
+    "session_rec22/11/5": {
+      "after": {
+        "file": "frames/f4071_m11_r6_deploy.jpg",
+        "line": 6105,
+        "sha256": "5af3616a6c7477f49d4e233ef413754c770ebdb8a8473673f2580d39db6dc60c"
+      },
+      "frame": {
+        "file": "frames/f4059_m11_r5_battle_start.jpg",
+        "line": 6088,
+        "sha256": "daa2e1e890a12a4cde9cc65a52345ace04ed3c12459c0c896fabaeb4a9648002"
+      },
+      "reason": "Target eliminated; no numeric after HP."
+    },
+    "session_rec22/11/6": {
+      "after": {
+        "file": "frames/f4148_m11_r7_deploy.jpg",
+        "line": 6197,
+        "sha256": "c2515c17345fb8501643cb0b53934a83368b1965c3a620049ff7403eecc1a4f1"
+      },
+      "frame": {
+        "file": "frames/f4108_m11_r6_battle_start.jpg",
+        "line": 6150,
+        "sha256": "fdeea248d0abafeebdc50a5069713f3a8e69ecedca7d60d4a54e19c99e3453ed"
+      },
+      "reason": "Shield overlap and dummy in enemy formation."
+    },
+    "session_rec22/13/4": {
+      "after": {
+        "file": "frames/f4545_m13_r5_deploy.jpg",
+        "line": 6809,
+        "sha256": "78257f2d65e033110722d3becf79957f4fce20c87575e652709cd2ee5eb4200f"
+      },
+      "frame": {
+        "file": "frames/f4523_m13_r4_battle_start.jpg",
+        "line": 6780,
+        "sha256": "17047c92c66dd37d490e3c053986f876eeaf9325d122b854807c73082db46025"
+      },
+      "reason": "Shield overlap and dummy in enemy formation."
+    },
+    "session_rec22/13/5": {
+      "after": {
+        "file": "frames/f4604_m13_r6_unknown_unit.jpg",
+        "line": 6889,
+        "sha256": "22874d42ad76e4bd1e491f434339df4d548b25bc84e7c84f88c42b2be967ecbd"
+      },
+      "frame": {
+        "file": "frames/f4592_m13_r5_battle_start.jpg",
+        "line": 6874,
+        "sha256": "99fa6f77a79f1b3bd585f894f956beccb8800895d1f62053ee675f31bdb40e0e"
+      },
+      "reason": "Target slot already eliminated before battle."
+    },
+    "session_rec22/13/7": {
+      "after": {
+        "file": "frames/f4741_m13_r8_unknown_unit.jpg",
+        "line": 7072,
+        "sha256": "9ee3f163708e892bc19b5ba6659ae966267364c59f07b09a43c16bdb431622c8"
+      },
+      "frame": {
+        "file": "frames/f4729_m13_r7_battle_start.jpg",
+        "line": 7053,
+        "sha256": "c15a6e85018b105a9c847832851db8770d082e4ce7633877d1d1ea1930f23a2d"
+      },
+      "reason": "Target slot already eliminated before battle."
+    },
+    "session_rec22/13/8": {
+      "after": {
+        "file": "frames/f4816_m13_r9_unknown_unit.jpg",
+        "line": 7166,
+        "sha256": "7f6d9aa7492f0edacbc0344e29072fac24c708151a246cdda9cc1526f65df8cc"
+      },
+      "frame": {
+        "file": "frames/f4798_m13_r8_battle_start.jpg",
+        "line": 7145,
+        "sha256": "07dbc54cc8ed9186b291260ce5538a7b076aaa9a6da607a2b8db6e96de700543"
+      },
+      "reason": "Shield overlap and dummy in enemy formation."
+    },
+    "session_rec22/15/4": {
+      "after": {
+        "file": "frames/f5080_m15_r5_deploy.jpg",
+        "line": 7554,
+        "sha256": "2d52aa63ae9943e06bcaf43471d16340da5d9d13a868cbee7e6df14c94f92fcf"
+      },
+      "frame": {
+        "file": "frames/f5066_m15_r4_battle_start.jpg",
+        "line": 7535,
+        "sha256": "60c671eafacbf7073e094ceb9d3791f09cc44521e1449de1d36044d32c9722e3"
+      },
+      "reason": "Unidentified item in telemetry and missing numeric enemy HP after elimination."
+    },
+    "session_rec22/16/4": {
+      "after": {
+        "file": "frames/f5331_m16_r5_deploy.jpg",
+        "line": 7936,
+        "sha256": "b735f72535c1a272e49462ad00810a20bf7ee2d415422f5c67130344fc49738b"
+      },
+      "frame": {
+        "file": "frames/f5294_m16_r4_battle_start.jpg",
+        "line": 7888,
+        "sha256": "35d77f58926bdd7cb4f1b28c8d7b1bbb1d0b43820613f8b8c02a48bf821dade3"
+      },
+      "reason": "Target eliminated; no numeric after HP."
+    },
+    "session_rec22/3/4": {
+      "after": {
+        "file": "frames/f1167_m3_r5_deploy.jpg",
+        "line": 1847,
+        "sha256": "15ebb0aa56bbfe698c4ef0b277cad7a975bf5213a42a13e594c61cb32c4d7616"
+      },
+      "frame": {
+        "file": "frames/f1146_m3_r4_battle_start.jpg",
+        "line": 1809,
+        "sha256": "aa4103f23b0c7e1a9fef218eb5628f4f478dcd9bfcd54893c8cf7e62ead9d864"
+      },
+      "reason": "Own HP 7 to 7, not 7 to 1 as recorded. Do not treat this round as a loss."
+    },
+    "session_rec22/3/5": {
+      "after": {
+        "file": "frames/f1257_m3_r6_unknown_unit.jpg",
+        "line": 1966,
+        "sha256": "02744972ec275adfe5f3df4499596d8d68dfd01c6f3687669d91dd37d001d139"
+      },
+      "frame": {
+        "file": "frames/f1215_m3_r5_battle_start.jpg",
+        "line": 1915,
+        "sha256": "83f5c601070a72453a281b8a609181ede51493ece7c26a9312075c94e8e9db66"
+      },
+      "reason": "Own HP 7 to 7, not 1 to 1 as recorded; skull-only opponent finish."
+    },
+    "session_rec22/3/6": {
+      "after": {
+        "file": "frames/f1340_m3_r7_unknown_unit.jpg",
+        "line": 2086,
+        "sha256": "f135aba0b5ad5d8436e1563b09032440f926b7cd6f91421a34b5569a57b89af3"
+      },
+      "frame": {
+        "file": "frames/f1314_m3_r6_battle_start.jpg",
+        "line": 2051,
+        "sha256": "7f53383a6f4364db8b37d4f69b8832951195ef95fcf51c9e7d4a556728d055d3"
+      },
+      "reason": "Own HP 7 to 7, not 1 to 1 as recorded; skull-only opponent finish."
+    },
+    "session_rec22/4/4": {
+      "after": {
+        "file": "frames/f1651_m4_r5_deploy.jpg",
+        "line": 2528,
+        "sha256": "10be21ddb7f4ff1d826dc819b6a19603d015aa945603705c24f94963e0d60270"
+      },
+      "frame": {
+        "file": "frames/f1638_m4_r4_battle_start.jpg",
+        "line": 2510,
+        "sha256": "4b5669db26b0e7fc0652898d3c6279176dffb86b1bc476182c0ee49a75be92ca"
+      },
+      "reason": "Target eliminated; no numeric after HP."
+    },
+    "session_rec22/4/5": {
+      "after": {
+        "file": "frames/f1711_m4_r6_unknown_unit.jpg",
+        "line": 2617,
+        "sha256": "f9ab98cbb366c7491e347ba7cf763407accd378b9ac86e851f75239b9a25f5ad"
+      },
+      "frame": {
+        "file": "frames/f1695_m4_r5_battle_start.jpg",
+        "line": 2594,
+        "sha256": "23154356077258b9c892301bd0b08e320a172752629661f95a4f69e754051cf0"
+      },
+      "reason": "Extra dummy and jumping unit; starting coordinates not resolved."
+    },
+    "session_rec22/4/6": {
+      "after": {
+        "file": "frames/f1781_m4_r7_unknown_unit.jpg",
+        "line": 2728,
+        "sha256": "c35ecfab5bf079c60e727fb59115f72eea6b8e1155b5a7fa5ead5246f6e24312"
+      },
+      "frame": {
+        "file": "frames/f1762_m4_r6_battle_start.jpg",
+        "line": 2692,
+        "sha256": "e4ab5e393304faa56be7acaf646c2f348efccc728c425be77f87fd3720364d1b"
+      },
+      "reason": "Target slot already eliminated before battle."
+    },
+    "session_rec22/5/4": {
+      "after": {
+        "file": "frames/f2005_m5_r5_deploy.jpg",
+        "line": 3059,
+        "sha256": "299549d033879596011505e32f4ca239ad4a55e05cdba685953183cf3150392f"
+      },
+      "frame": {
+        "file": "frames/f1992_m5_r4_battle_start.jpg",
+        "line": 3043,
+        "sha256": "66cfcb190eeb46befdca72ffbed68612f4d5ea7c939f6833b2f3887504eea9a3"
+      },
+      "reason": "Target eliminated; no numeric after HP."
+    },
+    "session_rec22/6/4": {
+      "after": {
+        "file": "frames/f2228_m6_r5_deploy.jpg",
+        "line": 3405,
+        "sha256": "3c1a97450f9cf4d6066eae2b8f9874fbc4c824c0dc109fcf435335b591176a2d"
+      },
+      "frame": {
+        "file": "frames/f2212_m6_r4_battle_start.jpg",
+        "line": 3380,
+        "sha256": "aa462c88eb7590f74ed61638e234c68df0b821886598f03b1da8d2571aa5b36d"
+      },
+      "reason": "Target slot already eliminated before battle."
+    },
+    "session_rec22/6/5": {
+      "after": {
+        "file": "frames/f2309_m6_r6_unknown_unit.jpg",
+        "line": 3515,
+        "sha256": "3813d715e474d3f9ca09c069a5129637133eb6d32458bb888b03aa109bbea977"
+      },
+      "frame": {
+        "file": "frames/f2274_m6_r5_battle_start.jpg",
+        "line": 3473,
+        "sha256": "0adf7741dd75a558ea6bd6248e361454bec46c9daed4ce141b2820a034b90291"
+      },
+      "reason": "Charge already in motion; cannot disambiguate starting positions."
+    },
+    "session_rec22/6/6": {
+      "after": {
+        "file": "frames/f2436_m6_r7_unknown_unit.jpg",
+        "line": 3667,
+        "sha256": "821041e5cb5f9e1980f33bf3faa50c6b63a9db2242bdf1d055650cf796356510"
+      },
+      "frame": {
+        "file": "frames/f2425_m6_r6_battle_start.jpg",
+        "line": 3651,
+        "sha256": "129ef6af8c76013357ca46b2e6fe7785c4649656957363e69cea9e0c832546a2"
+      },
+      "reason": "Overlapping charge in progress."
+    },
+    "session_rec22/6/7": {
+      "after": {
+        "file": "frames/f2509_m6_r8_unknown_unit.jpg",
+        "line": 3759,
+        "sha256": "cba6710667dc61fd594b3856575ea4d1807b7b68456e9a37bc1c1e6825a6f87f"
+      },
+      "frame": {
+        "file": "frames/f2483_m6_r7_battle_start.jpg",
+        "line": 3724,
+        "sha256": "aefbff74da94cabcfd971a39bddf7dcc46c2645e688754d354d6ac6b6518351d"
+      },
+      "reason": "Charge already in motion; cannot disambiguate starting positions."
+    },
+    "session_rec22/7/5": {
+      "after": {
+        "file": "frames/f2838_m7_r6_deploy.jpg",
+        "line": 4279,
+        "sha256": "1be0f875952a015d4e13f6e582cbb0a083241434ccfddf3483d8f7fc6b48c54e"
+      },
+      "frame": {
+        "file": "frames/f2823_m7_r5_battle_start.jpg",
+        "line": 4259,
+        "sha256": "22d456c068e61fe7161de940d60da8135499cf4e4be7edc1702de44d87e16acd"
+      },
+      "reason": "Target slot already eliminated before battle."
+    },
+    "session_rec22/8/4": {
+      "after": {
+        "file": "frames/f3135_m8_r5_deploy.jpg",
+        "line": 4708,
+        "sha256": "7fcffcb8cb3b2fc7c3145e8e057d10b7046ff32202711cb87848d1ffd9c823e9"
+      },
+      "frame": {
+        "file": "frames/f3119_m8_r4_battle_start.jpg",
+        "line": 4689,
+        "sha256": "8b6f2ede719661e602022ab2af82b3ce1345881744698f3cb400f41b70def10e"
+      },
+      "reason": "Target eliminated; no numeric after HP."
+    },
+    "session_rec22/9/4": {
+      "after": {
+        "file": "frames/f3378_m9_r5_deploy.jpg",
+        "line": 5069,
+        "sha256": "7f91fecf5888a57295a407fd5679f3d9ac9e74c4a31c551fd19d6942a09923ba"
+      },
+      "frame": {
+        "file": "frames/f3364_m9_r4_battle_start.jpg",
+        "line": 5052,
+        "sha256": "d15825eac2622347fc8318477e048d92f7ca3f81a40cc49b15a70fc963d376b1"
+      },
+      "reason": "Training dummy not accounted for in own snapshot."
+    },
+    "session_rec22/9/5": {
+      "after": {
+        "file": "frames/f3429_m9_r6_unknown_unit.jpg",
+        "line": 5145,
+        "sha256": "7d16825a954a3c3c72805d2953aa5110c98e88560ea9f5d655f0fecd7baf7c1e"
+      },
+      "frame": {
+        "file": "frames/f3420_m9_r5_battle_start.jpg",
+        "line": 5133,
+        "sha256": "309d369454db81ac2f71afbceff45bd0eb60636069086b801241e3c7a3340e6a"
+      },
+      "reason": "Target slot already eliminated before battle."
+    },
+    "session_rec22/9/6": {
+      "after": {
+        "file": "frames/f3497_m9_r7_deploy.jpg",
+        "line": 5228,
+        "sha256": "64668488441f698d52e3ee2175dd595b59e615d4d3652e5d5bc3a1d4a875b4c0"
+      },
+      "frame": {
+        "file": "frames/f3477_m9_r6_battle_start.jpg",
+        "line": 5205,
+        "sha256": "958dcadf1014f3cea776d35d131d765fa7d3d2a024d8d3015254be6efdd93c49"
+      },
+      "reason": "Training dummy not accounted for in own snapshot."
+    },
+    "session_rec22/9/7": {
+      "after": {
+        "file": "frames/f3570_m9_r8_unknown_unit.jpg",
+        "line": 5338,
+        "sha256": "9420480cea6e9c504c5e67a6f1e99dfa40d03d59188adcd18bc27471457c1c49"
+      },
+      "frame": {
+        "file": "frames/f3558_m9_r7_battle_start.jpg",
+        "line": 5319,
+        "sha256": "854fa34eeed127cd8ff38ac043982c7ba2ae417ea5415ee9f58fe42114197d22"
+      },
+      "reason": "Target slot already eliminated before battle."
+    }
+  },
+  "session": "session_rec22",
+  "source_sha256": "aadba05b5f81a5eca0d5b816129bde8bb9124243f7ab50d9893cd8d5044ef157",
+  "terminals": {
+    "session_rec22/10/5": {
+      "evidence": {
+        "after": "frames/f3850_m10_r5_battle.jpg",
+        "enemy_banner": null,
+        "enemy_hp_after": null,
+        "enemy_hp_before": 5,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": null,
+        "hp_before": 10,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": null,
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f3841_m10_r5_battle_start.jpg": "eb1fd0be2032e4a2b045ecd44981c7c1d663d33735a13d42d3c26551add3a8cc",
+          "frames/f3850_m10_r5_battle.jpg": "a712e66d82d0fa0608808f5bbd087fd38b10ee623416a7fdd8579bdaaaddc596"
+        }
+      },
+      "frame": "frames/f3841_m10_r5_battle_start.jpg",
+      "outcome": null,
+      "record_sha256": "8e0ec249ad5f003834d73838467bf443b3af8bb8fae7d2a244443a8132aee745",
+      "review_note": "Skull only, no paired WIN/LOSE."
+    },
+    "session_rec22/11/7": {
+      "evidence": {
+        "after": "frames/f4236_m11_r7_battle.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 1,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": null,
+        "hp_before": 3,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f4201_m11_r7_battle_start.jpg": "6db3b24c3a0f8ff7e77c9614167e1678165b63d71d66b96d0ba4169795d7df8d",
+          "frames/f4236_m11_r7_battle.jpg": "44f1e012f6c2ff2ce0341cf5c103d93775dd2a269ba0504a036d6276dc6b84e4"
+        }
+      },
+      "frame": "frames/f4201_m11_r7_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "4e39e9c0180e30790fb090e050a445bfced067e05969cd3c791eb27ff44e7845",
+      "review_note": "Trait dummy and shield overlap."
+    },
+    "session_rec22/12/3": {
+      "board": {
+        "0,2": {
+          "stars": 2,
+          "troop_id": "barbarian"
+        },
+        "0,3": {
+          "stars": 1,
+          "troop_id": "mega_knight"
+        },
+        "2,4": {
+          "stars": 2,
+          "troop_id": "musketeer"
+        },
+        "3,0": {
+          "stars": 2,
+          "troop_id": "archer"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Archer and Mega Knight replaced earlier scout Dart Goblin and Stab Goblin. Start overlay clears f4359, confirming Barbarian two stars. Green merge sigil. Slot reorder corroborated f4371.",
+      "enemy_levels": {
+        "0,2": 15,
+        "0,3": 13,
+        "2,4": 14,
+        "3,0": 15
+      },
+      "enemy_ruler": "spirit_empress",
+      "evidence": {
+        "after": "frames/f4369_m12_r3_orb.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 10,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 0,
+        "hp_after": null,
+        "hp_before": 4,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 2,
+        "own_slot_before": 3,
+        "sha256": {
+          "frames/f4357_m12_r3_battle_start.jpg": "fb336f28a396d50177a29d2e0f689e1a822e1f99848ceeb848aa77a117ec328e",
+          "frames/f4369_m12_r3_orb.jpg": "e095a62bd21f94ff0906aeea2941d5d7db423c10ce9b62a04ff3843394319170"
+        }
+      },
+      "frame": "frames/f4357_m12_r3_battle_start.jpg",
+      "outcome": "loss",
+      "own_board_sha256": "42182bb79451e97c9ee34857ac32d8005a0a8873134075b0488662fbefefbd78",
+      "own_levels": {
+        "0,2": 10,
+        "0,4": 10,
+        "3,2": 15,
+        "3,4": 15
+      },
+      "record_sha256": "e6a87e7d08ee455ca24bfe3ea2df1e4aa7d85023165bd580b423b47be3aeccd7",
+      "review_note": "Blue portrait moved 3 to 2; f4371 confirms reordered names. Final army differs from f4349. Enemy green portrait-side merge sigil, not Echo.",
+      "support": [
+        {
+          "file": "frames/f4349_m12_r3_scout_enemy_item.jpg",
+          "line": 6524,
+          "sha256": "e8a0ffab077c5905f1b17f5eac0d4d81e8978e71363e1189e05940d5f103a23a"
+        },
+        {
+          "file": "frames/f4359_m12_r3_orb.jpg",
+          "line": 6537,
+          "sha256": "5950271db1178435f756c6701c75c6d969195741bc6ab8714d9ee4d3a8716aee"
+        },
+        {
+          "file": "frames/f4371_m12_r3_orb.jpg",
+          "line": 6550,
+          "sha256": "a5519e40c4a1747bc88a29cfbbe6586911363b572a97c3ff1352f381a5000f43"
+        }
+      ]
+    },
+    "session_rec22/13/9": {
+      "evidence": {
+        "after": "frames/f4890_m13_r9_battle.jpg",
+        "enemy_banner": "LOSE",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 1,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": null,
+        "hp_before": 5,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "WIN",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f4872_m13_r9_battle_start.jpg": "37d818ef5bef251175f3b14df463510276761fe896814316ec6022eb8e2ee833",
+          "frames/f4890_m13_r9_battle.jpg": "bc353f57be12adf0f268569e0952ee7dbcd5ddd5800379474ad3a9de89c8782e"
+        }
+      },
+      "frame": "frames/f4872_m13_r9_battle_start.jpg",
+      "outcome": "win",
+      "record_sha256": "ba28c2956cae082eb974d2527a0ea870bbf300e418e8d1d385deca0d45fcda47",
+      "review_note": "Trait dummy and shield overlap."
+    },
+    "session_rec22/15/5": {
+      "evidence": {
+        "after": "frames/f5138_m15_r5_orb.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 6,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": null,
+        "hp_before": 5,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 2,
+        "own_slot_before": 2,
+        "sha256": {
+          "frames/f5124_m15_r5_battle_start.jpg": "d9de16411527ebc9d4c8d3b0f3d8d042576ebfb26578ed96c72da1c98f4864aa",
+          "frames/f5138_m15_r5_orb.jpg": "b0495e3c33e3ee0348fc1523a725d3cc9fc9f91983dc64000710b46d1e04911d"
+        }
+      },
+      "frame": "frames/f5124_m15_r5_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "fa3011ca9dc0138b88d3d913d2a6f3558499afe132c98ba5ec75e37e1dd4657c",
+      "review_note": "Fading but legible badges. Unknown own item; overlapping shields."
+    },
+    "session_rec22/16/5": {
+      "evidence": {
+        "after": "frames/f5399_m16_r5_battle.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 6,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": null,
+        "hp_before": 2,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 2,
+        "own_slot_before": 2,
+        "sha256": {
+          "frames/f5381_m16_r5_battle_start.jpg": "f054f1a27bfe32bce451a2bf8ac32a77e025c9ccfaf3526e3ffe3e8f7de5e332",
+          "frames/f5399_m16_r5_battle.jpg": "60bfd959be708a513b63def2805d88675a6e575d2248d07e9727a50f72d75f1e"
+        }
+      },
+      "frame": "frames/f5381_m16_r5_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "2a58d696b1f592649c0603d542e686e08ce007cb20f0aa0908a3e8e2de139083",
+      "review_note": "Tombstone and uncertain equipment."
+    },
+    "session_rec22/3/7": {
+      "evidence": {
+        "after": "frames/f1483_m3_r7_orb.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 2,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": null,
+        "hp_before": 7,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f1454_m3_r7_battle_start.jpg": "6a2c9e99b2aaf6ba9478c6350bcc38699a6ac1c93f6bea893fd50835933fc1f5",
+          "frames/f1483_m3_r7_orb.jpg": "23df01c5d61123b5385829fd31fa2562a9e336ac2ca5a2a05192b63c5e1e9198"
+        }
+      },
+      "frame": "frames/f1454_m3_r7_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "97e4baf555c3550b8bf08f199d7c59c0823287b858a912b921f0fddf0c434314",
+      "review_note": "Start HP 7 diverges from telemetry 1; multiple moving units."
+    },
+    "session_rec22/4/7": {
+      "evidence": {
+        "after": "frames/f1853_m4_r7_battle.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 10,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 0,
+        "hp_after": null,
+        "hp_before": 1,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 1,
+        "own_slot_before": 1,
+        "sha256": {
+          "frames/f1840_m4_r7_battle_start.jpg": "290c9527f0bcd98871fe29212fac87350319b3b18d084671fb49b42fc3d900c7",
+          "frames/f1853_m4_r7_battle.jpg": "2bbbbc2d0f1e0c576f10e86bbc979f2d1896514bc6fc37092808947378c84e5a"
+        }
+      },
+      "frame": "frames/f1840_m4_r7_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "9d19b217c428c638f868229c6ff990d1e9fb6e5ccf7a55e27a781d9fd0a6d19f",
+      "review_note": "Jump in progress; trait dummy not securely located."
+    },
+    "session_rec22/5/5": {
+      "evidence": {
+        "after": "frames/f2057_m5_r5_orb.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 10,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 0,
+        "hp_after": null,
+        "hp_before": 6,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 1,
+        "own_slot_before": 1,
+        "sha256": {
+          "frames/f2044_m5_r5_battle_start.jpg": "ded52e4b4c24299bf6a42d8cd3e32f3c1b9911c3097136618cd75f2c4e61fb2f",
+          "frames/f2057_m5_r5_orb.jpg": "80a2f9dee265bf886d55adf70b9ad0eb18c76f9952e11382d9efb14a6a8ffe07"
+        }
+      },
+      "frame": "frames/f2044_m5_r5_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "549d59036cad2486fe69ea2d420c39035ebe28d0db50d1f9fe3d17b24caeb04c",
+      "review_note": "Both sides include trait dummies; charged units and shields obscure cells."
+    },
+    "session_rec22/6/8": {
+      "evidence": {
+        "after": "frames/f2579_m6_r8_orb.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 4,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 0,
+        "hp_after": null,
+        "hp_before": 1,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 1,
+        "own_slot_before": 1,
+        "sha256": {
+          "frames/f2570_m6_r8_battle_start.jpg": "62e94408a4a81628557fca7e9704e46fba96d5e51af1f4aecdaf1cd335bec702",
+          "frames/f2579_m6_r8_orb.jpg": "1ac33d9fc5282a103c7598ad704dc338ed288cd1311d495d2a356b163b67cdaa"
+        }
+      },
+      "frame": "frames/f2570_m6_r8_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "38997697d4bc33bd5291f1dfb828b9201d39f0d0dac920f917361780d0347e34",
+      "review_note": "Overlapping charge at start."
+    },
+    "session_rec22/7/7": {
+      "evidence": {
+        "after": "frames/f2968_m7_r7_battle.jpg",
+        "enemy_banner": null,
+        "enemy_hp_after": null,
+        "enemy_hp_before": 5,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 0,
+        "hp_after": null,
+        "hp_before": 3,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": null,
+        "own_slot_after": 1,
+        "own_slot_before": 1,
+        "sha256": {
+          "frames/f2959_m7_r7_battle_start.jpg": "1344662321971c1b1f9b583dc9989b38cecc0b9d730ae8fcb3d809c5de455bb9",
+          "frames/f2968_m7_r7_battle.jpg": "3d8884da13e4aacc96c4c18bef474ff478b23c41a5db3e794b21594371d4f6a6"
+        }
+      },
+      "frame": "frames/f2959_m7_r7_battle_start.jpg",
+      "outcome": null,
+      "record_sha256": "e6568fba501200ded42f2dbce9fd7526172966a397e0b7047decf65ea2bee1e3",
+      "review_note": "No paired badges through f2968. Excluded f2969 (mis-tagged r1, skull only). Equipment not resolved."
+    },
+    "session_rec22/8/5": {
+      "evidence": {
+        "after": "frames/f3202_m8_r5_battle.jpg",
+        "enemy_banner": "LOSE",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 2,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": null,
+        "hp_before": 10,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "WIN",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f3182_m8_r5_battle_start.jpg": "63a33d23b20f6115c95dbade89bd917ee090192b4965794d3abdf74d84cffdef",
+          "frames/f3202_m8_r5_battle.jpg": "53308e7bc6c6ba4bb4f5ee46356470f5122c91e62141511d94e235b3e54758f9"
+        }
+      },
+      "frame": "frames/f3182_m8_r5_battle_start.jpg",
+      "outcome": "win",
+      "record_sha256": "73131446f7b7291b7271b21b71647196987ed4f3e45e37860764c6cc34fc3df7",
+      "review_note": "Assassins in motion and obscured item."
+    },
+    "session_rec22/9/8": {
+      "evidence": {
+        "after": "frames/f3634_m9_r8_battle.jpg",
+        "enemy_banner": "WIN",
+        "enemy_hp_after": null,
+        "enemy_hp_before": 4,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 0,
+        "hp_after": null,
+        "hp_before": 4,
+        "identity_method": "blue_owner_red_target_portrait_continuity",
+        "own_banner": "LOSE",
+        "own_slot_after": 1,
+        "own_slot_before": 1,
+        "sha256": {
+          "frames/f3623_m9_r8_battle_start.jpg": "54d1439e11b1faf6f2a11aa190b60f60986821a1e72ef4bfcb5b3f645e1fedb4",
+          "frames/f3634_m9_r8_battle.jpg": "f0e9921ef7628b05f092e1f2c99a30d5140ab26b41b6195e31203225120fb0c6"
+        }
+      },
+      "frame": "frames/f3623_m9_r8_battle_start.jpg",
+      "outcome": "loss",
+      "record_sha256": "7feac0da28b29ba73475e92128bb1b4a8d0a9a331ffd457900bb70b905a78fd8",
+      "review_note": "Extra own trait dummy not in snapshot."
+    }
+  },
+  "transitions": {
+    "session_rec22/11/3": {
+      "board": {
+        "0,1": {
+          "stars": 1,
+          "troop_id": "boss_bandit"
+        },
+        "0,3": {
+          "stars": 1,
+          "troop_id": "giant"
+        },
+        "3,1": {
+          "stars": 2,
+          "troop_id": "archer_queen"
+        },
+        "3,3": {
+          "stars": 2,
+          "troop_id": "firecracker"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Start shield flashes; corroborated by scout and f3960. Monster Drink animation is not a star upgrade.",
+      "enemy_levels": {
+        "0,1": 13,
+        "0,3": 11,
+        "3,1": 15,
+        "3,3": 16
+      },
+      "enemy_ruler": "royale_king",
+      "evidence": {
+        "after": "frames/f3970_m11_r4_deploy.jpg",
+        "enemy_hp_after": 7,
+        "enemy_hp_before": 7,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": 7,
+        "hp_before": 10,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f3958_m11_r3_battle_start.jpg": "63f43eeac84299afaf35ecdd594b863cab014411d4ae2aafdb50fde59aa143f2",
+          "frames/f3970_m11_r4_deploy.jpg": "2a61c73221d0a9c921f4c3f3269166910c518302ec4c9425bf7d891fe70f0a28"
+        }
+      },
+      "frame": "frames/f3958_m11_r3_battle_start.jpg",
+      "outcome": "loss",
+      "own_board_sha256": "4cddf09a536bc1bf203f11738b7058b72ede7506f3c357f3c0d41c708b167b70",
+      "own_levels": {
+        "0,2": 12,
+        "0,3": 11,
+        "3,0": 15,
+        "3,2": 12
+      },
+      "record_sha256": "79465970661b7a8add82f50af3c0d9665b99a78f0567d8247b1443855b7a0fd7",
+      "support": [
+        {
+          "file": "frames/f3949_m11_r3_scout_enemy_item.jpg",
+          "line": 5922,
+          "sha256": "210ceb7309515b3e1f834f779bfc13b9f6e93be059f33bb7d994c96e95b900d4"
+        },
+        {
+          "file": "frames/f3960_m11_r3_orb.jpg",
+          "line": 5938,
+          "sha256": "dc026ffcff08a7e6478d85f2f937fadf5b019cfd8b3bdcd6849373918a9d49ab"
+        }
+      ]
+    },
+    "session_rec22/11/4": {
+      "board": {
+        "0,1": {
+          "stars": 1,
+          "troop_id": "pekka"
+        },
+        "0,3": {
+          "stars": 1,
+          "troop_id": "goblin_machine"
+        },
+        "2,0": {
+          "stars": 2,
+          "troop_id": "spear_goblin"
+        },
+        "3,1": {
+          "stars": 1,
+          "troop_id": "witch"
+        },
+        "3,3": {
+          "stars": 1,
+          "troop_id": "the_echo"
+        },
+        "3,4": {
+          "stars": 2,
+          "troop_id": "princess"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Five troops plus a purple Echo without a printed level. Ruler blue-dot sigil; Monster Drink head effect.",
+      "enemy_levels": {
+        "0,1": 12,
+        "0,3": 14,
+        "2,0": 14,
+        "3,1": 14,
+        "3,3": null,
+        "3,4": 16
+      },
+      "enemy_ruler": "echo_sage",
+      "evidence": {
+        "after": "frames/f4022_m11_r5_deploy.jpg",
+        "enemy_hp_after": 4,
+        "enemy_hp_before": 7,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 2,
+        "hp_after": 7,
+        "hp_before": 7,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f4006_m11_r4_battle_start.jpg": "c160257294a964835274369bfc63351726329fec8adfd260ab229ecbc6ce8c00",
+          "frames/f4022_m11_r5_deploy.jpg": "06996df73d66093f9e71df5416a64935cd4a7a13ce0f21b89d9af65247fc4fb1"
+        }
+      },
+      "frame": "frames/f4006_m11_r4_battle_start.jpg",
+      "outcome": "win",
+      "own_board_sha256": "0b886edb609c8691d902537756c5c83f0a0c58e2b3b956932d8f0d846ba5a982",
+      "own_levels": {
+        "0,2": 12,
+        "0,3": 12,
+        "3,0": 15,
+        "3,2": 12,
+        "3,4": 15
+      },
+      "record_sha256": "d9c15018612cd13e631a87aa911b71c108d1bc22488ccb50d92a1b86d363e91e",
+      "support": [
+        {
+          "file": "frames/f3997_m11_r4_scout_enemy_item.jpg",
+          "line": 5997,
+          "sha256": "130a8430e810be41ed287f0668681a02314892355e0d805ea7eeeac030e0b22d"
+        },
+        {
+          "file": "frames/f4008_m11_r4_orb.jpg",
+          "line": 6011,
+          "sha256": "6b771261d0ea633cd273b6526e42ad65d25b86af7b5245dcafc9281dadeb8af3"
+        }
+      ]
+    },
+    "session_rec22/13/3": {
+      "board": {
+        "0,2": {
+          "stars": 2,
+          "troop_id": "tesla"
+        },
+        "0,3": {
+          "stars": 2,
+          "troop_id": "pekka"
+        },
+        "0,4": {
+          "stars": 1,
+          "troop_id": "mini_pekka"
+        },
+        "2,3": {
+          "stars": 1,
+          "troop_id": "witch"
+        },
+        "3,3": {
+          "stars": 1,
+          "troop_id": "elixir_collector"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Valkyrie present in prior scout but absent at start. Three troops, Tesla and collector, Monster Drink buff.",
+      "enemy_levels": {
+        "0,2": null,
+        "0,3": 14,
+        "0,4": 16,
+        "2,3": 14,
+        "3,3": null
+      },
+      "enemy_ruler": "battle_machine",
+      "evidence": {
+        "after": "frames/f4483_m13_r4_deploy.jpg",
+        "enemy_hp_after": 3,
+        "enemy_hp_before": 7,
+        "enemy_slot_after": 2,
+        "enemy_slot_before": 1,
+        "hp_after": 7,
+        "hp_before": 7,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 1,
+        "own_slot_before": 2,
+        "sha256": {
+          "frames/f4469_m13_r3_battle_start.jpg": "29b68adc06beea6bda3b777b1a6aa2e656c1781ca956f5952d848ac589e16aa4",
+          "frames/f4483_m13_r4_deploy.jpg": "b3723d72381966f7dcb9a070203c572f814b94021004aa3929742b1dc70472c8"
+        }
+      },
+      "frame": "frames/f4469_m13_r3_battle_start.jpg",
+      "outcome": "win",
+      "own_board_sha256": "e5638e2254c9aad40971e85ea869723f9aaf483cc077eb2ad08706eb2d757727",
+      "own_levels": {
+        "0,2": 12,
+        "3,0": 12,
+        "3,2": 13,
+        "3,4": 13
+      },
+      "record_sha256": "3add9bc80089749b25ef2366195a481d40338dc4531b0bcf1e61f2f73e49ac86",
+      "support": [
+        {
+          "file": "frames/f4459_m13_r3_scout_enemy_item.jpg",
+          "line": 6691,
+          "sha256": "f25a7d751ef7e8fd5662eaf7656ba35ea569798992daa17251ecefc894b7ce76"
+        },
+        {
+          "file": "frames/f4471_m13_r3_orb.jpg",
+          "line": 6705,
+          "sha256": "1805ce21c0cc27281f0f22f8dadc3a5f5ac7cd3326f5709291344c004ab97aa1"
+        }
+      ]
+    },
+    "session_rec22/13/6": {
+      "board": {
+        "0,1": {
+          "stars": 2,
+          "troop_id": "pekka"
+        },
+        "0,2": {
+          "stars": 2,
+          "troop_id": "tesla"
+        },
+        "0,4": {
+          "stars": 1,
+          "troop_id": "mega_knight"
+        },
+        "2,0": {
+          "stars": 3,
+          "troop_id": "mortar"
+        },
+        "2,2": {
+          "stars": 2,
+          "troop_id": "boss_bandit"
+        },
+        "2,4": {
+          "stars": 2,
+          "troop_id": "witch"
+        },
+        "3,0": {
+          "stars": 3,
+          "troop_id": "firecracker"
+        },
+        "3,3": {
+          "stars": 1,
+          "troop_id": "elixir_collector"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Five troops, three structures. P.E.K.K.A and Mega Knight swapped sides from scout; Boss Bandit one row forward, confirmed from f4649 and f4651.",
+      "enemy_levels": {
+        "0,1": 14,
+        "0,2": null,
+        "0,4": 16,
+        "2,0": null,
+        "2,2": 14,
+        "2,4": 14,
+        "3,0": 16,
+        "3,3": null
+      },
+      "enemy_ruler": "battle_machine",
+      "evidence": {
+        "after": "frames/f4667_m13_r7_unknown_unit.jpg",
+        "enemy_hp_after": 3,
+        "enemy_hp_before": 3,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": 5,
+        "hp_before": 7,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f4649_m13_r6_battle_start.jpg": "d4e7314799611faf38828b53899fb2751361e0f8d5a76bbe897a64fa3f53ebd4",
+          "frames/f4667_m13_r7_unknown_unit.jpg": "8671568859bd2ad542178aea3e0bb6e8c2d8265be6a4f0849dbc84334ccd88c7"
+        }
+      },
+      "frame": "frames/f4649_m13_r6_battle_start.jpg",
+      "outcome": "loss",
+      "own_board_sha256": "344a2a47e564df5ad1c270bc5dc0cb4b76b18a817c586953ae968073fcb79557",
+      "own_levels": {
+        "0,1": 13,
+        "0,2": 12,
+        "3,0": 12,
+        "3,1": 15,
+        "3,2": 13,
+        "3,4": 13
+      },
+      "record_sha256": "5fd23aa8f8072b7eb0d69b05350ce6be36841c7ce7550561c08ede0eca873982",
+      "support": [
+        {
+          "file": "frames/f4638_m13_r6_scout_enemy_item.jpg",
+          "line": 6927,
+          "sha256": "4d3d25e25973424f0804552644a80115e66431ce8ccf137857aa18c0a9215b9c"
+        },
+        {
+          "file": "frames/f4651_m13_r6_orb.jpg",
+          "line": 6942,
+          "sha256": "fccb8b030ce1c65196fdb0984cfbe186e44514309c9dde8962a63ed918ca85d7"
+        }
+      ]
+    },
+    "session_rec22/16/3": {
+      "board": {
+        "2,2": {
+          "stars": 2,
+          "troop_id": "giant"
+        },
+        "2,3": {
+          "stars": 1,
+          "troop_id": "pekka"
+        },
+        "3,2": {
+          "stars": 1,
+          "troop_id": "musketeer"
+        },
+        "3,3": {
+          "stars": 2,
+          "troop_id": "valkyrie"
+        },
+        "3,4": {
+          "stars": 2,
+          "troop_id": "the_echo"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Gold Echo moved to 3,4 from 3,0. P.E.K.K.A added by battle start. Ignore star animation over own portrait f5264; names visible.",
+      "enemy_levels": {
+        "2,2": 16,
+        "2,3": 16,
+        "3,2": 16,
+        "3,3": 16,
+        "3,4": null
+      },
+      "enemy_ruler": "echo_sage",
+      "evidence": {
+        "after": "frames/f5264_m16_r4_unknown_unit.jpg",
+        "enemy_hp_after": 8,
+        "enemy_hp_before": 8,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": 2,
+        "hp_before": 6,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 3,
+        "own_slot_before": 3,
+        "sha256": {
+          "frames/f5249_m16_r3_battle_start.jpg": "18d44bea0b769f7b75c3ea11a7e672b0fd842bd75d005a06e4e0e3f2a7554157",
+          "frames/f5264_m16_r4_unknown_unit.jpg": "777b1ce3b3ac013d4664b253abd2561b936b56bd678fea49ba71adc35dc211fb"
+        }
+      },
+      "frame": "frames/f5249_m16_r3_battle_start.jpg",
+      "outcome": "loss",
+      "own_board_sha256": "07af73f04b003a24a9635fd151ef0df5a784fa07cb191f696a490cbf8cd2f62d",
+      "own_levels": {
+        "0,1": 12,
+        "0,2": 10,
+        "3,0": 13,
+        "3,2": 15
+      },
+      "record_sha256": "a7d54b1b862a36cf17c64fd4dd11a37260486b6d0ff7029b7b94baa418f104fb",
+      "support": [
+        {
+          "file": "frames/f5237_m16_r3_scout_enemy_item.jpg",
+          "line": 7810,
+          "sha256": "fba3075f4b4e3d22fd208c23ec5eddae9515cb34fe2153e71f2bccc990e12c3b"
+        },
+        {
+          "file": "frames/f5251_m16_r3_orb.jpg",
+          "line": 7827,
+          "sha256": "daa0f5b6168862d6fbcdf536c83ecbb6fb58fa121a317b094fcf663057f80357"
+        }
+      ]
+    },
+    "session_rec22/4/3": {
+      "board": {
+        "0,3": {
+          "stars": 2,
+          "troop_id": "knight"
+        },
+        "1,1": {
+          "stars": 3,
+          "troop_id": "stab_goblin"
+        },
+        "3,0": {
+          "stars": 2,
+          "troop_id": "spear_goblin"
+        },
+        "3,2": {
+          "stars": 2,
+          "troop_id": "archer"
+        },
+        "3,4": {
+          "stars": 3,
+          "troop_id": "bomber"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Knight in front has two stars by f1586, no longer one as in the earlier scout.",
+      "enemy_levels": {
+        "0,3": 13,
+        "1,1": 15,
+        "3,0": 13,
+        "3,2": 15,
+        "3,4": 12
+      },
+      "enemy_ruler": "elixir_loong",
+      "evidence": {
+        "after": "frames/f1597_m4_r4_deploy.jpg",
+        "enemy_hp_after": 10,
+        "enemy_hp_before": 10,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 0,
+        "hp_after": 4,
+        "hp_before": 8,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 2,
+        "own_slot_before": 1,
+        "sha256": {
+          "frames/f1584_m4_r3_battle_start.jpg": "391fe940948dad3bfb6fe6952aedbd82a20215b2b711d5980e9d02e09ddc9501",
+          "frames/f1597_m4_r4_deploy.jpg": "acdcd3bd67e3ee1fa020ff390654a0db0df7c4bbeb36d401799b3db3cc26bde1"
+        }
+      },
+      "frame": "frames/f1584_m4_r3_battle_start.jpg",
+      "outcome": "loss",
+      "own_board_sha256": "dc63428f8666f4c0cb7bbe719de4894e78bfe994aed39ccfa3c7b5498ece1c43",
+      "own_levels": {
+        "0,1": 12,
+        "0,2": 11,
+        "0,3": 10,
+        "3,4": 15
+      },
+      "record_sha256": "10f3c040efc5af75b2a0225870a95a3eecf54bef8e4d43e3067293a64ee148f8",
+      "support": [
+        {
+          "file": "frames/f1576_m4_r3_scout_enemy_item.jpg",
+          "line": 2409,
+          "sha256": "ec94ddbfd62017e7bfde62b8f14d6a944441e9a25d84d5f452ff4d87507199f2"
+        },
+        {
+          "file": "frames/f1586_m4_r3_orb.jpg",
+          "line": 2422,
+          "sha256": "3b2da2eb85384b75d93f27af4953b7f525aae23c3b6741836e9c82c3a2e58457"
+        }
+      ]
+    },
+    "session_rec22/7/3": {
+      "board": {
+        "0,2": {
+          "stars": 2,
+          "troop_id": "giant"
+        },
+        "0,3": {
+          "stars": 2,
+          "troop_id": "valkyrie"
+        },
+        "3,2": {
+          "stars": 2,
+          "troop_id": "witch"
+        },
+        "3,4": {
+          "stars": 1,
+          "troop_id": "mini_pekka"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Bamboo visible on own half; not a troop. Ronin effects are not an equipment label.",
+      "enemy_levels": {
+        "0,2": 14,
+        "0,3": 14,
+        "3,2": 14,
+        "3,4": 16
+      },
+      "enemy_ruler": "ronin",
+      "evidence": {
+        "after": "frames/f2717_m7_r4_deploy.jpg",
+        "enemy_hp_after": 5,
+        "enemy_hp_before": 8,
+        "enemy_slot_after": 2,
+        "enemy_slot_before": 2,
+        "hp_after": 10,
+        "hp_before": 10,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f2703_m7_r3_battle_start.jpg": "0505019b34da2556344bd3b20c57b1e9a2a96e3f17d6e2121075dd35ac7efc9e",
+          "frames/f2717_m7_r4_deploy.jpg": "021875995e576abe9828a014198c0883b963becce09ebafdb57780f5a8cbfd12"
+        }
+      },
+      "frame": "frames/f2703_m7_r3_battle_start.jpg",
+      "outcome": "win",
+      "own_board_sha256": "86286c89e1eb53d9b53cdaa5ae946a10bb8d8c9d6cb64924543b56472b302424",
+      "own_levels": {
+        "0,1": 12,
+        "0,2": 10,
+        "3,0": 13,
+        "3,2": 15
+      },
+      "record_sha256": "2b742880ddfaa8c05251bcab0011e867219aa53d00c4c6694081e480829dd84f",
+      "support": [
+        {
+          "file": "frames/f2694_m7_r3_scout_enemy_item.jpg",
+          "line": 4058,
+          "sha256": "cc497e0231e7e4039b1a08fb13e71ba144fc0910b711fc0d8007230fa65504fe"
+        },
+        {
+          "file": "frames/f2705_m7_r3_orb.jpg",
+          "line": 4074,
+          "sha256": "170dfdbe6d55be3c99637f000fe98299ff2e9bb90d836fd316267217bdc74958"
+        }
+      ]
+    },
+    "session_rec22/7/4": {
+      "board": {
+        "0,1": {
+          "stars": 1,
+          "troop_id": "mega_knight"
+        },
+        "0,2": {
+          "stars": 2,
+          "troop_id": "giant"
+        },
+        "0,3": {
+          "has_item": true,
+          "item_id": null,
+          "stars": 2,
+          "troop_id": "golden_knight"
+        },
+        "2,2": {
+          "has_item": true,
+          "item_id": "dagger",
+          "stars": 2,
+          "troop_id": "archer"
+        },
+        "2,4": {
+          "stars": 2,
+          "troop_id": "musketeer"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Shield particles clear by f2765. Item visible on Golden Knight but not identified.",
+      "enemy_levels": {
+        "0,1": 13,
+        "0,2": 12,
+        "0,3": 12,
+        "2,2": 16,
+        "2,4": 12
+      },
+      "enemy_ruler": "dagger_duchess",
+      "evidence": {
+        "after": "frames/f2778_m7_r5_unknown_unit.jpg",
+        "enemy_hp_after": 5,
+        "enemy_hp_before": 8,
+        "enemy_slot_after": 1,
+        "enemy_slot_before": 1,
+        "hp_after": 10,
+        "hp_before": 10,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f2763_m7_r4_battle_start.jpg": "ed9095c6ca1f6c73048259a896e5f17a4439ea7861e06835d685048b66bc920c",
+          "frames/f2778_m7_r5_unknown_unit.jpg": "8e6bcdcd710d75378dc59cf71bbf4ed32f1f91ece49b34b79d11f15e5ee99614"
+        }
+      },
+      "frame": "frames/f2763_m7_r4_battle_start.jpg",
+      "outcome": "win",
+      "own_board_sha256": "be25eb7ce19d26c1258c847ed800e5a36132bf7de88849a0dbf86e5eb559d97a",
+      "own_levels": {
+        "0,1": 13,
+        "0,2": 10,
+        "3,0": 13,
+        "3,2": 15,
+        "3,4": 15
+      },
+      "record_sha256": "c9716698815c558d13668a57b993b74580000d4978b8949a0f9b8792d8ee1efa",
+      "support": [
+        {
+          "file": "frames/f2755_m7_r4_scout_enemy_item.jpg",
+          "line": 4160,
+          "sha256": "97bdb617444f46367ba3e5abc03220093bd0ea955ad308e7d0a36ae91b9e09bb"
+        },
+        {
+          "file": "frames/f2765_m7_r4_orb.jpg",
+          "line": 4173,
+          "sha256": "fe8559c5c7bea396e71e0ac90304343c984e7f979d4211045ba4e4ad3111ca34"
+        }
+      ]
+    },
+    "session_rec22/7/6": {
+      "board": {
+        "0,1": {
+          "stars": 2,
+          "troop_id": "mega_knight"
+        },
+        "0,2": {
+          "stars": 2,
+          "troop_id": "giant"
+        },
+        "0,3": {
+          "has_item": true,
+          "item_id": null,
+          "stars": 2,
+          "troop_id": "golden_knight"
+        },
+        "0,4": {
+          "stars": 2,
+          "troop_id": "skeleton_king"
+        },
+        "2,0": {
+          "has_item": true,
+          "item_id": "dagger",
+          "stars": 3,
+          "troop_id": "musketeer"
+        },
+        "2,3": {
+          "stars": 2,
+          "troop_id": "archer"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Musketeer moved right to left 2,4 to 2,0 and Archer 2,2 to 2,3 since scout. Golden Knight item visible but not identified.",
+      "enemy_levels": {
+        "0,1": 13,
+        "0,2": 12,
+        "0,3": 12,
+        "0,4": 13,
+        "2,0": 12,
+        "2,3": 16
+      },
+      "enemy_ruler": "dagger_duchess",
+      "evidence": {
+        "after": "frames/f2898_m7_r7_deploy.jpg",
+        "enemy_hp_after": 5,
+        "enemy_hp_before": 5,
+        "enemy_slot_after": 0,
+        "enemy_slot_before": 1,
+        "hp_after": 3,
+        "hp_before": 10,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 1,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f2882_m7_r6_battle_start.jpg": "e09b8ff23e2d04d037ac6bcd3a1bdc3347e743da4ef804aed88ee3455286afe3",
+          "frames/f2898_m7_r7_deploy.jpg": "a91785eac6046f249269a832807a9389043ad5cb6de76001fd7a9ee8fe4bae3b"
+        }
+      },
+      "frame": "frames/f2882_m7_r6_battle_start.jpg",
+      "outcome": "loss",
+      "own_board_sha256": "1fb9ad4c5e60184d838c04712c34468767fbe8953ffb442715122494d4e584d4",
+      "own_levels": {
+        "0,1": 13,
+        "0,2": 10,
+        "0,3": 11,
+        "3,0": 13,
+        "3,2": 15,
+        "3,4": 15
+      },
+      "record_sha256": "509146bea7571a4db69e40be722bcba179488e39c2cbe09736e2895e140dddc2",
+      "support": [
+        {
+          "file": "frames/f2872_m7_r6_scout_enemy_item.jpg",
+          "line": 4325,
+          "sha256": "2d7ef39f8e51adc2b32db8eb4e321b324525832f90a3c6711bce19949676b043"
+        },
+        {
+          "file": "frames/f2884_m7_r6_orb.jpg",
+          "line": 4338,
+          "sha256": "b8180c4633552e29848288e43fb0e51a47195441062ec4ae0747970bb46ce2f1"
+        }
+      ]
+    },
+    "session_rec22/8/3": {
+      "board": {
+        "0,2": {
+          "stars": 1,
+          "troop_id": "inferno_tower"
+        },
+        "1,1": {
+          "stars": 1,
+          "troop_id": "boss_bandit"
+        },
+        "1,3": {
+          "stars": 2,
+          "troop_id": "elixir_collector"
+        },
+        "2,3": {
+          "stars": 1,
+          "troop_id": "mega_knight"
+        },
+        "3,1": {
+          "stars": 1,
+          "troop_id": "mini_pekka"
+        },
+        "3,2": {
+          "stars": 1,
+          "troop_id": "firecracker"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Two structures plus four troops. Shield overlap at start: separate IDs by fire tower, tank and pipe silhouettes, scout and f3069.",
+      "enemy_levels": {
+        "0,2": null,
+        "1,1": 15,
+        "1,3": null,
+        "2,3": 16,
+        "3,1": 16,
+        "3,2": 14
+      },
+      "enemy_ruler": "battle_machine",
+      "evidence": {
+        "after": "frames/f3079_m8_r4_deploy.jpg",
+        "enemy_hp_after": 2,
+        "enemy_hp_before": 7,
+        "enemy_slot_after": 3,
+        "enemy_slot_before": 1,
+        "hp_after": 10,
+        "hp_before": 10,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 0,
+        "own_slot_before": 0,
+        "sha256": {
+          "frames/f3067_m8_r3_battle_start.jpg": "b38cde930101629935660c205e07f228715a415796ac3ee9530ce0e61a5f7b05",
+          "frames/f3079_m8_r4_deploy.jpg": "afc4fe02ee35326aeffe5fef723d93075191ee79e7d97ade4d2e7d931d34f34c"
+        }
+      },
+      "frame": "frames/f3067_m8_r3_battle_start.jpg",
+      "outcome": "win",
+      "own_board_sha256": "066a6fd71ec9bc1544f59b645eaf742358b24d8fd9a7c6f94b17559de13c615a",
+      "own_levels": {
+        "0,0": 13,
+        "0,1": 10,
+        "0,2": 12,
+        "3,2": 13
+      },
+      "record_sha256": "74d7fd3ce280d1bcc6d3db44d168eb4e4511f3fa8fda818b2ebca0b510fbed7d",
+      "support": [
+        {
+          "file": "frames/f3056_m8_r3_scout_enemy_item.jpg",
+          "line": 4597,
+          "sha256": "de3232c071ec16696ed667a677130ef882be93bc2a17b7ee57b1655a57bd913b"
+        },
+        {
+          "file": "frames/f3069_m8_r3_orb.jpg",
+          "line": 4612,
+          "sha256": "0092ba8d6d76717ab0ba63fffe8da46fcdbc51424bcd280f4bafea9bd568dc22"
+        }
+      ]
+    },
+    "session_rec22/9/2": {
+      "board": {
+        "0,2": {
+          "stars": 1,
+          "troop_id": "elixir_collector"
+        },
+        "1,1": {
+          "stars": 1,
+          "troop_id": "valkyrie"
+        },
+        "1,2": {
+          "stars": 1,
+          "troop_id": "knight"
+        },
+        "3,2": {
+          "stars": 1,
+          "troop_id": "princess"
+        }
+      },
+      "board_method": "manual_start_and_adjacent_frames",
+      "board_note": "Three troops plus one structure: tank/pipe at 0,2 from f3235 and f3256, gone by f3258. Valkyrie and Knight both one row behind it; Valkyrie not in the scout.",
+      "enemy_levels": {
+        "0,2": null,
+        "1,1": 16,
+        "1,2": 16,
+        "3,2": 16
+      },
+      "enemy_ruler": "battle_machine",
+      "evidence": {
+        "after": "frames/f3271_m9_r3_deploy.jpg",
+        "enemy_hp_after": 4,
+        "enemy_hp_before": 7,
+        "enemy_slot_after": 3,
+        "enemy_slot_before": 3,
+        "hp_after": 10,
+        "hp_before": 10,
+        "identity_method": "visible_name_and_ruler",
+        "own_slot_after": 1,
+        "own_slot_before": 2,
+        "sha256": {
+          "frames/f3256_m9_r2_battle_start.jpg": "0cd0fee25736cf45378d76174f3a5b08cca18d3edc87814ab84e5ae8b153d488",
+          "frames/f3271_m9_r3_deploy.jpg": "d44921b4a22b33edb90c275e03f504b0ddb930ead7c95733cb68a5ee3d51d1f0"
+        }
+      },
+      "frame": "frames/f3256_m9_r2_battle_start.jpg",
+      "outcome": "win",
+      "own_board_sha256": "2c0bfdc743549b4759e85bb19013b6bd3f4456c1b3277574ea58a2d0a8b89e77",
+      "own_levels": {
+        "0,1": 12,
+        "0,2": 12,
+        "3,2": 13
+      },
+      "record_sha256": "cdf7bfa6633ebd0076aca58b3b852f7aad25ab8de8bf047b813a447e973f8612",
+      "supersedes_sha256": "b60d2162dc3310eda08537e71e823f41369c6d0620ea7f0d42e1ddb67b83d547",
+      "support": [
+        {
+          "file": "frames/f3235_m9_r2_scout_enemy_item.jpg",
+          "line": 4856,
+          "sha256": "05d93668c1c66d4ed9db997f36ff926c3b56b133cc3d80d9af94352957e0ca6a"
+        },
+        {
+          "file": "frames/f3258_m9_r2_battle.jpg",
+          "line": 4890,
+          "sha256": "5a786b3aab5f9b3662d7f42822e59f08b437b6eba8238412729566bdd0e679ba"
+        }
+      ]
+    }
+  },
+  "version": 2
+}

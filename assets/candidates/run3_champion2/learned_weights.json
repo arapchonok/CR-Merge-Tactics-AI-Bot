@@ -1,0 +1,63 @@
+{
+  "weights": {
+    "empress_quest3_merge_target": 45,
+    "empress_denial_min_merges": 41,
+    "empress_denial_min_round_override": 9,
+    "empress_merge_bonus_active": 23.546284,
+    "empress_cheap_merge_extra_bonus": 16.0,
+    "empress_cheap_pair_starter_bonus": 7.709396,
+    "empress_2star_board_lone_1star_keep": 18.979051,
+    "empress_3star_board_lone_1star_keep": 2.873561,
+    "empress_cyclable_2star_keep": 6.229371,
+    "empress_offplan_buy_relax": 0.514161,
+    "merge_bonus_on_board": 36.572283,
+    "merge_bonus_off_board": 20.875759,
+    "pair_keep_bonus_base": 16.286335,
+    "meta_archetype_weight": 0.25,
+    "tier_list_weight": 0.152361,
+    "trait_synergy_weight": 0.830149,
+    "star_power_weight": 0.926513,
+    "frontline_balance_weight": 1.257844,
+    "denial_bonus_scale": 0.537726,
+    "sell_margin_scale": 1.058668,
+    "board_swap_liq_min_val": 26.424837,
+    "expectimax_2ply_weight": 1.12003,
+    "nnue_blend_weight": 0.268078,
+    "empress_cycle_min_elixir": 3
+  },
+  "metadata": {
+    "generation": 117,
+    "ipop_restarts": 5,
+    "gate_fitness": 0.1327,
+    "gate_paired_diff": 0.222,
+    "gate_paired_se": 0.0835,
+    "gate_games": 128,
+    "prev_champion_fitness": -0.0893,
+    "baseline_anchor_fitness": 0.0141,
+    "anchor_vs_baseline_fitness": 0.1769,
+    "anchor_vs_baseline_win1": 0.2578,
+    "anchor_vs_baseline_top2": 0.5234,
+    "win1_rate": 0.25,
+    "top2_rate": 0.5156,
+    "avg_merges": 15.74,
+    "q20_rate": 0.3281,
+    "q45_rate": 0.0,
+    "sigma": 0.16,
+    "flight_recorder_summary": {
+      "combat_pairs": 5,
+      "sim_agreement": 0.6,
+      "sim_agreement_baseline": 0.6,
+      "skipped_unknown_units": 47,
+      "recorded_matches": 22,
+      "recorded_top2_rate": 0.2727
+    },
+    "nnue": {
+      "backend": "numpy:adam",
+      "samples": 16588,
+      "samples_raw": 56005,
+      "val_samples": 1659,
+      "loss": 0.06546,
+      "val_acc": 0.7854
+    }
+  }
+}

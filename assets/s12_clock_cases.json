@@ -1,0 +1,85 @@
+{
+  "session_rec16/1/4": {
+    "frame": "frames/f0415_m1_r4_battle_start.jpg",
+    "enemy_ruler": "royale_king",
+    "board": {
+      "0,1": {
+        "troop_id": "valkyrie",
+        "stars": 1
+      },
+      "0,2": {
+        "troop_id": "bandit",
+        "stars": 1
+      },
+      "0,3": {
+        "troop_id": "giant",
+        "stars": 2
+      },
+      "2,2": {
+        "troop_id": "firecracker",
+        "stars": 2
+      },
+      "2,3": {
+        "troop_id": "archer",
+        "stars": 2
+      }
+    },
+    "our_items": {
+      "0,1": "dagger"
+    },
+    "outcome": "loss",
+    "evidence": {
+      "after": "frames/f0428_m1_r5_deploy.jpg",
+      "hp_before": 10,
+      "hp_after": 8,
+      "sha256": {
+        "frames/f0415_m1_r4_battle_start.jpg": "a483a84fe9d4af7103001b8e36324c38ed44a02ff13fa6266b8b125eb5a51f24",
+        "frames/f0428_m1_r5_deploy.jpg": "90e91f35f32978f62fb2beaf1cf295a8ada7667d4d41fc6065ee2d9de10b76c9"
+      }
+    }
+  },
+  "session_rec17/0/5": {
+    "frame": "frames/f0173_m0_r5_battle_start.jpg",
+    "enemy_ruler": "dagger_duchess",
+    "board": {
+      "0,2": {
+        "troop_id": "pekka",
+        "stars": 1
+      },
+      "3,0": {
+        "troop_id": "firecracker",
+        "stars": 2
+      },
+      "3,1": {
+        "troop_id": "magic_archer",
+        "stars": 1
+      },
+      "3,2": {
+        "troop_id": "firecracker",
+        "stars": 3,
+        "item_id": "dagger"
+      },
+      "3,3": {
+        "troop_id": "princess",
+        "stars": 1
+      },
+      "3,4": {
+        "troop_id": "bomber",
+        "stars": 3
+      }
+    },
+    "our_items": {
+      "3,2": "dagger"
+    },
+    "outcome": "loss",
+    "evidence": {
+      "after": "frames/f0184_m0_r6_deploy.jpg",
+      "hp_before": 7,
+      "hp_after": 3,
+      "sha256": {
+        "frames/f0173_m0_r5_battle_start.jpg": "de4984c6d7ea4d9666311623ba2d9bca001d4a85384ce0408c9d90ebca2f8711",
+        "frames/f0184_m0_r6_deploy.jpg": "c49e44020a80fdc6fb5cc3e3a445a51573a4896e42fb0859b9d192ed628983bf"
+      }
+    }
+  }
+}

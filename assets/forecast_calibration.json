@@ -1,0 +1,66 @@
+{
+  "features": [
+    "hp",
+    "p_win",
+    "unknown",
+    "size_diff",
+    "late"
+  ],
+  "w": [
+    -0.9152,
+    0.2379,
+    2.2717,
+    0.0349,
+    -0.1285,
+    -0.3048
+  ],
+  "n": 1188,
+  "sessions": 34,
+  "holdout_excluded": "session_rec23",
+  "dealt": {
+    "features": [
+      "win_hp",
+      "enemy_n"
+    ],
+    "w": [
+      1.0719,
+      0.6682,
+      -0.0347
+    ],
+    "raw_mean": 3.406,
+    "n": 345
+  },
+  "lost": {
+    "features": [
+      "loss_hp",
+      "enemy_n"
+    ],
+    "w": [
+      1.6655,
+      0.4926,
+      -0.0305
+    ],
+    "raw_mean": 3.687,
+    "n": 365
+  },
+  "cv_n": 1188,
+  "cv_brier": 0.159,
+  "cv_brier_raw": 0.1624,
+  "cv_auc": 0.842,
+  "damage": {
+    "dealt": {
+      "n": 345,
+      "real_mean": 3.23,
+      "sim_mean": 3.41,
+      "cv_mae_raw": 0.746,
+      "cv_mae_cal": 0.736
+    },
+    "lost": {
+      "n": 365,
+      "real_mean": 3.35,
+      "sim_mean": 3.69,
+      "cv_mae_raw": 1.004,
+      "cv_mae_cal": 0.871
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "rules_version": "s12-2026-12-08.1",
+  "created_utc": "2026-12-14T15:51:17.378075+00:00",
+  "enabled": true,
+  "gate_passed": true,
+  "holdout_excluded": "session_rec23",
+  "n_fights": 169,
+  "sessions": [
+    "session_rec12",
+    "session_rec14",
+    "session_rec15",
+    "session_rec16",
+    "session_rec17",
+    "session_rec20",
+    "session_rec22",
+    "session_rec24",
+    "session_rec25",
+    "session_rec26",
+    "session_rec27",
+    "session_rec28"
+  ],
+  "params": {
+    "hit_speed_mult": 0.94176,
+    "fixed_timer_mult": 1.1275,
+    "first_attack_delay": 0.18835,
+    "ability_damage_mult": 0.94176,
+    "shield_mult": 1.06184,
+    "crit_chance": 0.159,
+    "crit_mult": 1.59275,
+    "tempo_jitter": 0.5,
+    "projectile_base": 0.1,
+    "projectile_per_hex": 0.1,
+    "windup": 1.0,
+    "ability_time": 1.0
+  },
+  "fast_sim_calibrator": {
+    "target": "lost_hp",
+    "platt": {
+      "a": 0.263407,
+      "b": 0.127408,
+      "eps": 0.001
+    },
+    "isotonic": [
+      {
+        "x_min": 0.0,
+        "x_max": 0.229167,
+        "y": 0.169643
+      },
+      {
+        "x_min": 0.291667,
+        "x_max": 0.604167,
+        "y": 0.375
+      },
+      {
+        "x_min": 0.645833,
+        "x_max": 0.8125,
+        "y": 0.75
+      },
+      {
+        "x_min": 0.833333,
+        "x_max": 0.979167,
+        "y": 0.75
+      },
+      {
+        "x_min": 1.0,
+        "x_max": 1.0,
+        "y": 0.902439
+      }
+    ],
+    "distilled_platt": {
+      "a": 0.293129,
+      "b": -0.022984,
+      "eps": 0.001
+    }
+  },
+  "cv_summary": {
+    "n_fights": 169,
+    "constant_brier": 0.2367,
+    "default_brier": 0.1407,
+    "default_acc": 0.8462,
+    "default_hp_mae": 0.8595,
+    "loso_brier": 0.1366,
+    "loso_acc": 0.858,
+    "loso_hp_mae": 0.8676,
+    "fast_raw_brier": 0.1631,
+    "fast_platt_loso_brier": 0.1438,
+    "fast_isotonic_loso_brier": 0.1433,
+    "fast_distilled_platt_loso_brier": 0.1442
+  },
+  "tempo_jitter_fit": {
+    "date": "2026-12-15",
+    "grid": "start_jitter 0-3 x tempo_jitter 0-1.3, 48 rollouts, 153 frame-labelled rounds",
+    "chosen": "tempo 0.5, start 0 (robust: improves 9/12 sessions, ~0 cost on upset-free ones; LOSO best 0.8 hurt clean sessions)",
+    "dev_loss_brier": [
+      0.1348,
+      0.1096
+    ],
+    "dev_hp_loss_mae": [
+      0.86,
+      0.833
+    ],
+    "holdout_holdout_loss_brier": [
+      0.0724,
+      0.0719
+    ],
+    "holdout_hp_loss_mae": [
+      0.539,
+      0.587
+    ],
+    "unit_stats": "all 29 troops + buildings match mergetactics.gg S12 lvl 16 (re-checked 2026-12-15)"
+  },
+  "notes": [
+    "2026-12-16: ranged shots fly 0.1+0.1/hex s and are wasted on dead targets; labelled-round Brier 0.1123->0.1091, HP MAE 1.59->1.56 (48 rollouts)",
+    "2026-12-24: windup and ability_time = the tempo read off the health and ability bars of 817 recorded fights. A hit lands at the end of a full interval, an ability is an action of its own of 1.2-3.2 s (ABILITY_TIME in mt_combat.py). On 710 fights with complete boards, not used for the timings: Brier 0.148->0.131, AUC 0.868->0.892 (24 rollouts, tempo_jitter 0.5); with tempo_jitter 0: 0.182->0.160, 0.826->0.858. MT_FIGHT_TEMPO=0 gives the old tempo."
+  ]
+}

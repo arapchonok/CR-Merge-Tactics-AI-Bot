@@ -1,0 +1,406 @@
+{
+ "note": "Win logit per unit and per active trait tier (tools/fit_board_values.py).",
+ "units": {
+  "archer": [
+   0.547,
+   0.983,
+   1.448,
+   2.485
+  ],
+  "barbarian": [
+   0.305,
+   0.652,
+   1.145,
+   1.573
+  ],
+  "valkyrie": [
+   0.31,
+   0.848,
+   1.339,
+   3.435
+  ],
+  "giant": [
+   0.511,
+   1.261,
+   2.109,
+   3.483
+  ],
+  "archer_queen": [
+   0.447,
+   1.087,
+   2.412,
+   3.894
+  ],
+  "knight": [
+   0.02,
+   0.349,
+   0.89,
+   1.097
+  ],
+  "musketeer": [
+   0.922,
+   1.426,
+   2.056,
+   3.332
+  ],
+  "royal_giant": [
+   0.585,
+   1.18,
+   1.989,
+   2.89
+  ],
+  "princess": [
+   0.611,
+   1.249,
+   2.116,
+   3.101
+  ],
+  "golden_knight": [
+   0.532,
+   1.391,
+   2.839,
+   4.212
+  ],
+  "stab_goblin": [
+   0.02,
+   0.348,
+   0.795,
+   0.974
+  ],
+  "spear_goblin": [
+   0.224,
+   0.649,
+   1.038,
+   1.669
+  ],
+  "dart_goblin": [
+   0.53,
+   1.104,
+   1.729,
+   2.351
+  ],
+  "goblin_demolisher": [
+   0.09,
+   0.471,
+   0.918,
+   1.62
+  ],
+  "goblin_machine": [
+   0.351,
+   0.961,
+   1.805,
+   3.549
+  ],
+  "bomber": [
+   0.317,
+   0.808,
+   1.396,
+   1.685
+  ],
+  "giant_skeleton": [
+   0.262,
+   0.865,
+   1.481,
+   2.481
+  ],
+  "royal_ghost": [
+   0.153,
+   0.591,
+   1.074,
+   2.193
+  ],
+  "witch": [
+   0.629,
+   1.173,
+   1.838,
+   2.974
+  ],
+  "skeleton_king": [
+   0.569,
+   1.196,
+   1.923,
+   3.245
+  ],
+  "firecracker": [
+   0.384,
+   1.001,
+   1.385,
+   2.35
+  ],
+  "magic_archer": [
+   0.576,
+   1.032,
+   1.806,
+   2.967
+  ],
+  "bandit": [
+   0.174,
+   0.644,
+   1.121,
+   2.005
+  ],
+  "boss_bandit": [
+   0.497,
+   1.049,
+   1.884,
+   3.066
+  ],
+  "pekka": [
+   1.077,
+   1.746,
+   2.77,
+   4.305
+  ],
+  "dark_prince": [
+   0.63,
+   0.987,
+   1.438,
+   2.289
+  ],
+  "executioner": [
+   0.954,
+   1.599,
+   2.329,
+   3.336
+  ],
+  "mini_pekka": [
+   0.196,
+   0.644,
+   1.257,
+   2.013
+  ],
+  "mega_knight": [
+   0.71,
+   1.508,
+   2.804,
+   4.385
+  ]
+ },
+ "traits": {
+  "clan": [
+   0.379,
+   1.14,
+   1.901
+  ],
+  "noble": [
+   0.437,
+   1.274,
+   2.11
+  ],
+  "goblin": [
+   0.003,
+   0.127,
+   0.251
+  ],
+  "undead": [
+   0.016,
+   0.016,
+   0.016
+  ],
+  "forest": [
+   0.429,
+   1.104,
+   1.779
+  ],
+  "ace": [
+   0.406,
+   0.665,
+   0.923
+  ],
+  "warrior": [
+   0.257,
+   0.292,
+   0.326
+  ],
+  "tank": [
+   0.653,
+   1.838,
+   3.023
+  ],
+  "ranger": [
+   0.248,
+   0.571,
+   0.894
+  ],
+  "superstar": [
+   0.34,
+   0.913,
+   1.486
+  ],
+  "assassin": [
+   0.422,
+   0.988,
+   1.555
+  ],
+  "blaster": [
+   0.821,
+   1.598,
+   2.375
+  ]
+ },
+ "extra": {
+  "front": 0.291,
+  "dagger": 1.035,
+  "item": 0.38
+ },
+ "weights": {
+  "archer*1": -0.748,
+  "archer*2": -0.3123,
+  "archer*3": 0.1532,
+  "archer*4": 1.1897,
+  "barbarian*1": -0.9907,
+  "barbarian*2": -0.6434,
+  "barbarian*3": -0.1503,
+  "barbarian*4": 0.2777,
+  "valkyrie*1": -0.985,
+  "valkyrie*2": -0.4471,
+  "valkyrie*3": 0.0441,
+  "valkyrie*4": 2.1401,
+  "giant*1": -0.7842,
+  "giant*2": -0.0339,
+  "giant*3": 0.8139,
+  "giant*4": 2.1881,
+  "archer_queen*1": -0.8485,
+  "archer_queen*2": -0.2087,
+  "archer_queen*3": 1.1164,
+  "archer_queen*4": 2.5992,
+  "knight*1": -1.2949,
+  "knight*2": -0.9457,
+  "knight*3": -0.4056,
+  "knight*4": -0.1984,
+  "musketeer*1": -0.3735,
+  "musketeer*2": 0.1304,
+  "musketeer*3": 0.7606,
+  "musketeer*4": 2.0371,
+  "royal_giant*1": -0.7099,
+  "royal_giant*2": -0.1149,
+  "royal_giant*3": 0.6936,
+  "royal_giant*4": 1.5944,
+  "princess*1": -0.6846,
+  "princess*2": -0.0465,
+  "princess*3": 0.8211,
+  "princess*4": 1.8062,
+  "golden_knight*1": -0.7633,
+  "golden_knight*2": 0.0957,
+  "golden_knight*3": 1.5442,
+  "golden_knight*4": 2.9173,
+  "stab_goblin*1": -1.2782,
+  "stab_goblin*2": -0.9467,
+  "stab_goblin*3": -0.5004,
+  "stab_goblin*4": -0.321,
+  "spear_goblin*1": -1.0715,
+  "spear_goblin*2": -0.6461,
+  "spear_goblin*3": -0.2568,
+  "spear_goblin*4": 0.3741,
+  "dart_goblin*1": -0.7655,
+  "dart_goblin*2": -0.1911,
+  "dart_goblin*3": 0.4342,
+  "dart_goblin*4": 1.0561,
+  "goblin_demolisher*1": -1.2052,
+  "goblin_demolisher*2": -0.8241,
+  "goblin_demolisher*3": -0.3767,
+  "goblin_demolisher*4": 0.3244,
+  "goblin_machine*1": -0.9442,
+  "goblin_machine*2": -0.3347,
+  "goblin_machine*3": 0.5099,
+  "goblin_machine*4": 2.2539,
+  "bomber*1": -0.9781,
+  "bomber*2": -0.4876,
+  "bomber*3": 0.1008,
+  "bomber*4": 0.3902,
+  "giant_skeleton*1": -1.0336,
+  "giant_skeleton*2": -0.4303,
+  "giant_skeleton*3": 0.1855,
+  "giant_skeleton*4": 1.1861,
+  "royal_ghost*1": -1.1427,
+  "royal_ghost*2": -0.7047,
+  "royal_ghost*3": -0.221,
+  "royal_ghost*4": 0.8979,
+  "witch*1": -0.6666,
+  "witch*2": -0.1226,
+  "witch*3": 0.5433,
+  "witch*4": 1.6786,
+  "skeleton_king*1": -0.7257,
+  "skeleton_king*2": -0.0994,
+  "skeleton_king*3": 0.6273,
+  "skeleton_king*4": 1.95,
+  "firecracker*1": -0.9113,
+  "firecracker*2": -0.2937,
+  "firecracker*3": 0.0894,
+  "firecracker*4": 1.0546,
+  "magic_archer*1": -0.7188,
+  "magic_archer*2": -0.2634,
+  "magic_archer*3": 0.5112,
+  "magic_archer*4": 1.6714,
+  "bandit*1": -1.1207,
+  "bandit*2": -0.651,
+  "bandit*3": -0.1746,
+  "bandit*4": 0.7101,
+  "boss_bandit*1": -0.7981,
+  "boss_bandit*2": -0.2458,
+  "boss_bandit*3": 0.5883,
+  "boss_bandit*4": 1.7707,
+  "pekka*1": -0.218,
+  "pekka*2": 0.451,
+  "pekka*3": 1.475,
+  "pekka*4": 3.01,
+  "dark_prince*1": -0.6648,
+  "dark_prince*2": -0.308,
+  "dark_prince*3": 0.1429,
+  "dark_prince*4": 0.9938,
+  "executioner*1": -0.3413,
+  "executioner*2": 0.3038,
+  "executioner*3": 1.0341,
+  "executioner*4": 2.0406,
+  "mini_pekka*1": -1.0997,
+  "mini_pekka*2": -0.6507,
+  "mini_pekka*3": -0.0386,
+  "mini_pekka*4": 0.7174,
+  "mega_knight*1": -0.5849,
+  "mega_knight*2": 0.2125,
+  "mega_knight*3": 1.5088,
+  "mega_knight*4": 3.0901,
+  "clan>=2": 0.3792,
+  "clan>=4": 0.7608,
+  "clan>=6": 0.0,
+  "noble>=2": 0.4373,
+  "noble>=4": 0.8362,
+  "noble>=6": 0.0,
+  "goblin>=2": 0.0032,
+  "goblin>=4": 0.1241,
+  "goblin>=6": 0.0,
+  "undead>=2": 0.0157,
+  "undead>=4": -0.1502,
+  "undead>=6": 0.0,
+  "forest>=2": 0.4294,
+  "forest>=4": 0.6747,
+  "forest>=6": 0.0,
+  "ace>=2": 0.4064,
+  "ace>=4": 0.2585,
+  "ace>=6": 0.0,
+  "warrior>=2": 0.2573,
+  "warrior>=4": 0.0343,
+  "warrior>=6": 0.0,
+  "tank>=2": 0.6534,
+  "tank>=4": 1.1848,
+  "tank>=6": 0.0,
+  "ranger>=2": 0.2485,
+  "ranger>=4": 0.3228,
+  "ranger>=6": 0.0,
+  "superstar>=2": 0.3397,
+  "superstar>=4": 0.5733,
+  "superstar>=6": 0.0,
+  "assassin>=2": 0.4216,
+  "assassin>=4": 0.5665,
+  "assassin>=6": 0.0,
+  "blaster>=2": 0.8209,
+  "blaster>=4": 0.7771,
+  "blaster>=6": 0.0,
+  "front": 0.2912,
+  "damage": 0.1437,
+  "no_front": 0.0791,
+  "dagger": 1.0348,
+  "item": 0.3803,
+  "count": 1.2952
+ }
+}

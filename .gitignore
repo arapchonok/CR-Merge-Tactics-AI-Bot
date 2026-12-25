@@ -1,0 +1,13 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+.env
+/*.mp4
+/*.mkv
+/*.mov
+/runs/
+/captures/
+/native/target/
+
+/assets/*.exe
+/dist/

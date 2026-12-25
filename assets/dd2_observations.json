@@ -1,0 +1,829 @@
+{
+ "checked": "2026-12-12",
+ "stats": {
+  "knight": {
+   "cost": 2,
+   "hp": [
+    1040,
+    1560,
+    2340,
+    3510
+   ],
+   "damage": [
+    65,
+    97,
+    145,
+    218
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "noble",
+    "tank"
+   ],
+   "quest_unlock": false
+  },
+  "archer": {
+   "cost": 2,
+   "hp": [
+    780,
+    1170,
+    1755,
+    2632
+   ],
+   "damage": [
+    130,
+    195,
+    292,
+    438
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "clan",
+    "ranger"
+   ],
+   "quest_unlock": false
+  },
+  "stab_goblin": {
+   "cost": 2,
+   "hp": [
+    520,
+    780,
+    1170,
+    1755
+   ],
+   "damage": [
+    130,
+    195,
+    292,
+    438
+   ],
+   "hit_speed": 1.11,
+   "move": "medium",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "goblin",
+    "assassin"
+   ],
+   "quest_unlock": false
+  },
+  "spear_goblin": {
+   "cost": 2,
+   "hp": [
+    520,
+    780,
+    1170,
+    1755
+   ],
+   "damage": [
+    130,
+    195,
+    292,
+    438
+   ],
+   "hit_speed": 1.42,
+   "move": "medium",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "goblin",
+    "blaster"
+   ],
+   "quest_unlock": false
+  },
+  "bomber": {
+   "cost": 2,
+   "hp": [
+    780,
+    1170,
+    1755,
+    2632
+   ],
+   "damage": [
+    130,
+    195,
+    292,
+    438
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 2,
+   "crit_chance": 0.15,
+   "traits": [
+    "undead",
+    "blaster"
+   ],
+   "quest_unlock": false
+  },
+  "barbarian": {
+   "cost": 2,
+   "hp": [
+    1040,
+    1560,
+    2340,
+    3510
+   ],
+   "damage": [
+    130,
+    195,
+    292,
+    438
+   ],
+   "hit_speed": 1.42,
+   "move": "medium",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "clan",
+    "assassin"
+   ],
+   "quest_unlock": true
+  },
+  "firecracker": {
+   "cost": 2,
+   "hp": [
+    780,
+    1170,
+    1755,
+    2632
+   ],
+   "damage": [
+    195,
+    292,
+    438,
+    656
+   ],
+   "hit_speed": 2,
+   "move": "very_slow",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "forest",
+    "blaster"
+   ],
+   "quest_unlock": false
+  },
+  "musketeer": {
+   "cost": 3,
+   "hp": [
+    999,
+    1599,
+    2558,
+    4092
+   ],
+   "damage": [
+    124,
+    198,
+    317,
+    507
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "noble",
+    "ranger"
+   ],
+   "quest_unlock": false
+  },
+  "valkyrie": {
+   "cost": 3,
+   "hp": [
+    1500,
+    2399,
+    3838,
+    6141
+   ],
+   "damage": [
+    93,
+    149,
+    239,
+    382
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "clan",
+    "warrior"
+   ],
+   "quest_unlock": false
+  },
+  "pekka": {
+   "cost": 3,
+   "hp": [
+    1891,
+    3026,
+    4841,
+    7745
+   ],
+   "damage": [
+    354,
+    566,
+    906,
+    1449
+   ],
+   "hit_speed": 2,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "ace",
+    "superstar"
+   ],
+   "quest_unlock": false
+  },
+  "dark_prince": {
+   "cost": 3,
+   "hp": [
+    1418,
+    2268,
+    3629,
+    5807
+   ],
+   "damage": [
+    118,
+    188,
+    301,
+    482
+   ],
+   "hit_speed": 1.42,
+   "move": "fast",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "ace",
+    "warrior"
+   ],
+   "quest_unlock": false
+  },
+  "giant_skeleton": {
+   "cost": 3,
+   "hp": [
+    1418,
+    2268,
+    3629,
+    5807
+   ],
+   "damage": [
+    58,
+    93,
+    149,
+    239
+   ],
+   "hit_speed": 2,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "undead",
+    "tank"
+   ],
+   "quest_unlock": true
+  },
+  "dart_goblin": {
+   "cost": 3,
+   "hp": [
+    750,
+    1199,
+    1918,
+    3069
+   ],
+   "damage": [
+    93,
+    149,
+    239,
+    382
+   ],
+   "hit_speed": 1.11,
+   "move": "fast",
+   "range": 4,
+   "crit_chance": 0.15,
+   "traits": [
+    "goblin",
+    "ranger"
+   ],
+   "quest_unlock": false
+  },
+  "goblin_demolisher": {
+   "cost": 3,
+   "hp": [
+    999,
+    1599,
+    2558,
+    4092
+   ],
+   "damage": [
+    93,
+    149,
+    239,
+    382
+   ],
+   "hit_speed": 1.42,
+   "move": "medium",
+   "range": 2,
+   "crit_chance": 0.15,
+   "traits": [
+    "goblin",
+    "warrior"
+   ],
+   "quest_unlock": true
+  },
+  "royal_ghost": {
+   "cost": 3,
+   "hp": [
+    672,
+    1075,
+    1719,
+    2750
+   ],
+   "damage": [
+    111,
+    178,
+    284,
+    455
+   ],
+   "hit_speed": 1.11,
+   "move": "medium",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "undead",
+    "assassin"
+   ],
+   "quest_unlock": false
+  },
+  "magic_archer": {
+   "cost": 3,
+   "hp": [
+    672,
+    1075,
+    1719,
+    2750
+   ],
+   "damage": [
+    84,
+    135,
+    215,
+    344
+   ],
+   "hit_speed": 1.11,
+   "move": "medium",
+   "range": 4,
+   "crit_chance": 0.15,
+   "traits": [
+    "forest",
+    "ranger"
+   ],
+   "quest_unlock": false
+  },
+  "executioner": {
+   "cost": 3,
+   "hp": [
+    945,
+    1511,
+    2418,
+    3868
+   ],
+   "damage": [
+    118,
+    188,
+    301,
+    482
+   ],
+   "hit_speed": 1.42,
+   "move": "medium",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "ace",
+    "blaster"
+   ],
+   "quest_unlock": true
+  },
+  "giant": {
+   "cost": 4,
+   "hp": [
+    1999,
+    3398,
+    5775,
+    9818
+   ],
+   "damage": [
+    93,
+    158,
+    269,
+    456
+   ],
+   "hit_speed": 2,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "clan",
+    "tank"
+   ],
+   "quest_unlock": false
+  },
+  "mini_pekka": {
+   "cost": 4,
+   "hp": [
+    750,
+    1274,
+    2165,
+    3681
+   ],
+   "damage": [
+    124,
+    211,
+    360,
+    611
+   ],
+   "hit_speed": 1.42,
+   "move": "medium",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "ace",
+    "assassin"
+   ],
+   "quest_unlock": false
+  },
+  "witch": {
+   "cost": 4,
+   "hp": [
+    945,
+    1605,
+    2728,
+    4638
+   ],
+   "damage": [
+    88,
+    149,
+    253,
+    430
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "undead",
+    "superstar"
+   ],
+   "quest_unlock": false
+  },
+  "royal_giant": {
+   "cost": 4,
+   "hp": [
+    2080,
+    3536,
+    6011,
+    10218
+   ],
+   "damage": [
+    97,
+    165,
+    279,
+    474
+   ],
+   "hit_speed": 2,
+   "move": "very_slow",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "noble",
+    "superstar"
+   ],
+   "quest_unlock": true
+  },
+  "princess": {
+   "cost": 4,
+   "hp": [
+    672,
+    1141,
+    1939,
+    3296
+   ],
+   "damage": [
+    111,
+    189,
+    322,
+    547
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 6,
+   "crit_chance": 0.15,
+   "traits": [
+    "noble",
+    "blaster"
+   ],
+   "quest_unlock": false
+  },
+  "mega_knight": {
+   "cost": 4,
+   "hp": [
+    1792,
+    3047,
+    5179,
+    8803
+   ],
+   "damage": [
+    111,
+    189,
+    322,
+    547
+   ],
+   "hit_speed": 2,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "ace",
+    "tank"
+   ],
+   "quest_unlock": false
+  },
+  "bandit": {
+   "cost": 4,
+   "hp": [
+    897,
+    1524,
+    2592,
+    4405
+   ],
+   "damage": [
+    111,
+    189,
+    322,
+    547
+   ],
+   "hit_speed": 1.42,
+   "move": "medium",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "forest",
+    "assassin"
+   ],
+   "quest_unlock": false
+  },
+  "goblin_machine": {
+   "cost": 4,
+   "hp": [
+    1345,
+    2286,
+    3887,
+    6607
+   ],
+   "damage": [
+    84,
+    143,
+    243,
+    412
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "goblin",
+    "superstar"
+   ],
+   "quest_unlock": false
+  },
+  "skeleton_king": {
+   "cost": 5,
+   "hp": [
+    1732,
+    3118,
+    5613,
+    10103
+   ],
+   "damage": [
+    107,
+    193,
+    348,
+    626
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "undead",
+    "warrior"
+   ],
+   "quest_unlock": false
+  },
+  "golden_knight": {
+   "cost": 5,
+   "hp": [
+    1300,
+    2340,
+    4212,
+    7581
+   ],
+   "damage": [
+    162,
+    292,
+    526,
+    947
+   ],
+   "hit_speed": 1.42,
+   "move": "medium",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "noble",
+    "warrior"
+   ],
+   "quest_unlock": false
+  },
+  "archer_queen": {
+   "cost": 5,
+   "hp": [
+    867,
+    1560,
+    2808,
+    5054
+   ],
+   "damage": [
+    107,
+    193,
+    348,
+    626
+   ],
+   "hit_speed": 1.42,
+   "move": "very_slow",
+   "range": 3,
+   "crit_chance": 0.15,
+   "traits": [
+    "clan",
+    "superstar"
+   ],
+   "quest_unlock": false
+  },
+  "boss_bandit": {
+   "cost": 5,
+   "hp": [
+    1300,
+    2340,
+    4212,
+    7581
+   ],
+   "damage": [
+    107,
+    193,
+    348,
+    626
+   ],
+   "hit_speed": 1.11,
+   "move": "very_slow",
+   "range": 1,
+   "crit_chance": 0.15,
+   "traits": [
+    "forest",
+    "tank"
+   ],
+   "quest_unlock": false
+  }
+ },
+ "traits": {
+  "clan": [
+   2,
+   4,
+   6
+  ],
+  "noble": [
+   2,
+   4,
+   6
+  ],
+  "goblin": [
+   2,
+   4,
+   6
+  ],
+  "undead": [
+   2,
+   4,
+   6
+  ],
+  "forest": [
+   2,
+   4,
+   6
+  ],
+  "ace": [
+   2,
+   4,
+   6
+  ],
+  "tank": [
+   2,
+   4,
+   6
+  ],
+  "ranger": [
+   2,
+   4,
+   6
+  ],
+  "assassin": [
+   2,
+   4,
+   6
+  ],
+  "blaster": [
+   2,
+   4,
+   6
+  ],
+  "warrior": [
+   2,
+   4,
+   6
+  ],
+  "superstar": [
+   2,
+   4,
+   6
+  ]
+ },
+ "rulers": {
+  "royale_king": [
+   1,
+   2,
+   4
+  ],
+  "spirit_empress": [
+   3,
+   25,
+   60
+  ],
+  "goblin_queen": [
+   2,
+   8,
+   20
+  ],
+  "elixir_loong": [
+   2,
+   3,
+   5
+  ],
+  "battle_machine": [
+   1,
+   5,
+   15
+  ],
+  "echo_sage": [
+   2,
+   4,
+   8
+  ],
+  "dagger_duchess": [
+   1,
+   2,
+   4
+  ],
+  "grand_warden": [
+   2,
+   8,
+   16
+  ],
+  "tomb_queen": [
+   3,
+   15,
+   50
+  ],
+  "ronin": [
+   1,
+   3,
+   5
+  ]
+ },
+ "duchess_s12": {
+  "quests": [
+   1,
+   2,
+   4
+  ],
+  "seconds_lt": 10,
+  "dagger": {
+   "damage_bonus": 0.2,
+   "range_bonus": 1,
+   "speed_bonus": 1.8,
+   "charges": 8
+  }
+ }
+}

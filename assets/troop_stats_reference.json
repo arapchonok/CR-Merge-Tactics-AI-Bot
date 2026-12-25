@@ -1,0 +1,582 @@
+{
+ "knight": {
+  "cost": 2,
+  "hp": [
+   1040,
+   1560,
+   2340,
+   3510
+  ],
+  "damage": [
+   65,
+   97,
+   145,
+   218
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "archer": {
+  "cost": 2,
+  "hp": [
+   780,
+   1170,
+   1755,
+   2632
+  ],
+  "damage": [
+   130,
+   195,
+   292,
+   438
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "stab_goblin": {
+  "cost": 2,
+  "hp": [
+   520,
+   780,
+   1170,
+   1755
+  ],
+  "damage": [
+   130,
+   195,
+   292,
+   438
+  ],
+  "hit_speed": 1.11,
+  "move": "medium",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "spear_goblin": {
+  "cost": 2,
+  "hp": [
+   520,
+   780,
+   1170,
+   1755
+  ],
+  "damage": [
+   130,
+   195,
+   292,
+   438
+  ],
+  "hit_speed": 1.42,
+  "move": "medium",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "bomber": {
+  "cost": 2,
+  "hp": [
+   780,
+   1170,
+   1755,
+   2632
+  ],
+  "damage": [
+   130,
+   195,
+   292,
+   438
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 2,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "barbarian": {
+  "cost": 2,
+  "hp": [
+   1040,
+   1560,
+   2340,
+   3510
+  ],
+  "damage": [
+   130,
+   195,
+   292,
+   438
+  ],
+  "hit_speed": 1.42,
+  "move": "medium",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "firecracker": {
+  "cost": 2,
+  "hp": [
+   780,
+   1170,
+   1755,
+   2632
+  ],
+  "damage": [
+   195,
+   292,
+   438,
+   656
+  ],
+  "hit_speed": 2.0,
+  "move": "very_slow",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "musketeer": {
+  "cost": 3,
+  "hp": [
+   999,
+   1599,
+   2558,
+   4092
+  ],
+  "damage": [
+   124,
+   198,
+   317,
+   507
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "valkyrie": {
+  "cost": 3,
+  "hp": [
+   1500,
+   2399,
+   3838,
+   6141
+  ],
+  "damage": [
+   93,
+   149,
+   239,
+   382
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "pekka": {
+  "cost": 3,
+  "hp": [
+   1891,
+   3026,
+   4841,
+   7745
+  ],
+  "damage": [
+   354,
+   566,
+   906,
+   1449
+  ],
+  "hit_speed": 2.0,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "dark_prince": {
+  "cost": 3,
+  "hp": [
+   1418,
+   2268,
+   3629,
+   5807
+  ],
+  "damage": [
+   118,
+   188,
+   301,
+   482
+  ],
+  "hit_speed": 1.42,
+  "move": "fast",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "giant_skeleton": {
+  "cost": 3,
+  "hp": [
+   1418,
+   2268,
+   3629,
+   5807
+  ],
+  "damage": [
+   58,
+   93,
+   149,
+   239
+  ],
+  "hit_speed": 2.0,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "dart_goblin": {
+  "cost": 3,
+  "hp": [
+   750,
+   1199,
+   1918,
+   3069
+  ],
+  "damage": [
+   93,
+   149,
+   239,
+   382
+  ],
+  "hit_speed": 1.11,
+  "move": "fast",
+  "range": 4,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "goblin_demolisher": {
+  "cost": 3,
+  "hp": [
+   999,
+   1599,
+   2558,
+   4092
+  ],
+  "damage": [
+   93,
+   149,
+   239,
+   382
+  ],
+  "hit_speed": 1.42,
+  "move": "medium",
+  "range": 2,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "royal_ghost": {
+  "cost": 3,
+  "hp": [
+   672,
+   1075,
+   1719,
+   2750
+  ],
+  "damage": [
+   111,
+   178,
+   284,
+   455
+  ],
+  "hit_speed": 1.11,
+  "move": "medium",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "magic_archer": {
+  "cost": 3,
+  "hp": [
+   672,
+   1075,
+   1719,
+   2750
+  ],
+  "damage": [
+   84,
+   135,
+   215,
+   344
+  ],
+  "hit_speed": 1.11,
+  "move": "medium",
+  "range": 4,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "executioner": {
+  "cost": 3,
+  "hp": [
+   945,
+   1511,
+   2418,
+   3868
+  ],
+  "damage": [
+   118,
+   188,
+   301,
+   482
+  ],
+  "hit_speed": 1.42,
+  "move": "medium",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "giant": {
+  "cost": 4,
+  "hp": [
+   1999,
+   3398,
+   5775,
+   9818
+  ],
+  "damage": [
+   93,
+   158,
+   269,
+   456
+  ],
+  "hit_speed": 2.0,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "mini_pekka": {
+  "cost": 4,
+  "hp": [
+   750,
+   1274,
+   2165,
+   3681
+  ],
+  "damage": [
+   124,
+   211,
+   360,
+   611
+  ],
+  "hit_speed": 1.42,
+  "move": "medium",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "witch": {
+  "cost": 4,
+  "hp": [
+   945,
+   1605,
+   2728,
+   4638
+  ],
+  "damage": [
+   88,
+   149,
+   253,
+   430
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "royal_giant": {
+  "cost": 4,
+  "hp": [
+   2080,
+   3536,
+   6011,
+   10218
+  ],
+  "damage": [
+   97,
+   165,
+   279,
+   474
+  ],
+  "hit_speed": 2.0,
+  "move": "very_slow",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "princess": {
+  "cost": 4,
+  "hp": [
+   672,
+   1141,
+   1939,
+   3296
+  ],
+  "damage": [
+   111,
+   189,
+   322,
+   547
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 6,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "mega_knight": {
+  "cost": 4,
+  "hp": [
+   1792,
+   3047,
+   5179,
+   8803
+  ],
+  "damage": [
+   111,
+   189,
+   322,
+   547
+  ],
+  "hit_speed": 2.0,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "bandit": {
+  "cost": 4,
+  "hp": [
+   897,
+   1524,
+   2592,
+   4405
+  ],
+  "damage": [
+   111,
+   189,
+   322,
+   547
+  ],
+  "hit_speed": 1.42,
+  "move": "medium",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "goblin_machine": {
+  "cost": 4,
+  "hp": [
+   1345,
+   2286,
+   3887,
+   6607
+  ],
+  "damage": [
+   84,
+   143,
+   243,
+   412
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "skeleton_king": {
+  "cost": 5,
+  "hp": [
+   1732,
+   3118,
+   5613,
+   10103
+  ],
+  "damage": [
+   107,
+   193,
+   348,
+   626
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "golden_knight": {
+  "cost": 5,
+  "hp": [
+   1300,
+   2340,
+   4212,
+   7581
+  ],
+  "damage": [
+   162,
+   292,
+   526,
+   947
+  ],
+  "hit_speed": 1.42,
+  "move": "medium",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "archer_queen": {
+  "cost": 5,
+  "hp": [
+   867,
+   1560,
+   2808,
+   5054
+  ],
+  "damage": [
+   107,
+   193,
+   348,
+   626
+  ],
+  "hit_speed": 1.42,
+  "move": "very_slow",
+  "range": 3,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ },
+ "boss_bandit": {
+  "cost": 5,
+  "hp": [
+   1300,
+   2340,
+   4212,
+   7581
+  ],
+  "damage": [
+   107,
+   193,
+   348,
+   626
+  ],
+  "hit_speed": 1.11,
+  "move": "very_slow",
+  "range": 1,
+  "crit_chance": 0.15,
+  "source": "mergetactics.gg S12 (Dec 8 balance), lvl 16, fetched 2026-12-09"
+ }
+}

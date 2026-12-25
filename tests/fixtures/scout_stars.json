@@ -1,0 +1,16 @@
+{
+  "session": "session_rec25",
+  "scope": "All scout_enemy_item JPEGs in match 0. Frames through 0196 were reviewed first. Frames 0224 and 0262 were added when the match ended.",
+  "labels": "Each batch of original JPEGs was reviewed manually before running either reader on that batch. Scouted rows 0 to 3, columns 0 to 4, dot for empty.",
+  "records": [
+    ["f0027_m0_r2_scout_enemy_item.jpg","4f3199f181ed6b492c032b6caea66fc9eadcc449b42f65fd8e35c72b86d1c622","..1.. ..... ..... ..2.."],
+    ["f0060_m0_r3_scout_enemy_item.jpg","3170990ee7a0453028df795a41c701737ccd4a73ca0897fe1953f8634a22c9ce",".122. ..... ..... ....."],
+    ["f0083_m0_r3_scout_enemy_item.jpg","d569708da479c8435d943075e7319e4d0283d8736aff8d18aa0183ccc9671b46","..221 ..... ..... ..2.."],
+    ["f0113_m0_r4_scout_enemy_item.jpg","bcca09e42c25e42b7846215a8142bc166564f3c4a3d186fae353a45235c826f0",".12.. ..... 2.... ..3.."],
+    ["f0139_m0_r4_scout_enemy_item.jpg","9b0e39fe2314141b0c3a406a6f1b0265f56dd7188e9c11f817376e6afb1674e8",".22.. ..... 2...2 ..4.."],
+    ["f0167_m0_r5_scout_enemy_item.jpg","02b0cfad437cc97f8c7d588a7b858a93c386128bc4bd032fd30ced303315b5f3","..... ..... .132. ..21."],
+    ["f0196_m0_r5_scout_enemy_item.jpg","4d8cd22bc45c24c57c63fbdd06afeac84c7fea42104eed60ae77d345f13ec039","..... ..... .132. ..21."],
+    ["f0224_m0_r6_scout_enemy_item.jpg","548ce14520f0a6e4a3e45c660815631b930eb1f1df363108079f3419764ef3b8",".2... ..... 2.2.3 2.4.."],
+    ["f0262_m0_r6_scout_enemy_item.jpg","718aa6b478a98047036d245858e1d7e5a6853b875913a85f34162a7fcb63d104",".3... ..... 3.2.3 3.4.."]
+  ]
+}

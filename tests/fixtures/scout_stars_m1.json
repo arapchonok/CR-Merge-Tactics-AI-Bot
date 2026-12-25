@@ -1,0 +1,15 @@
+{
+  "session": "session_rec25",
+  "scope": "All scout_enemy_item JPEGs in match 1. The scout bar locator and star classifier were fixed before this review.",
+  "labels": "Original JPEGs reviewed manually before running either reader on these frames. Scouted rows 0 to 3, columns 0 to 4, dot for empty.",
+  "records": [
+    ["f0290_m1_r1_scout_enemy_item.jpg","1da9a21a81ac400fa43797d08c4a990f930008eb70806fdcfea556321f7dc2f6","..1.. ..... ..... ....."],
+    ["f0314_m1_r2_scout_enemy_item.jpg","c7d91e90b76cd7c5795497c994673d4959683085f856e091ec00727e6d010488",".21.. ..... ..... ....."],
+    ["f0349_m1_r3_scout_enemy_item.jpg","09b3f1fdea3c3de4ee2aedafe15a2a4b07dc5de97e23d61952334d08b8f3424f","..2.. ...2. ..... ..1.."],
+    ["f0367_m1_r3_scout_enemy_item.jpg","2dcdc5a0821f30fedbf1cca109b3dc66074df22da07fb64c141573fa52160f26","..2.. ..... ..... 1.1.1"],
+    ["f0397_m1_r4_scout_enemy_item.jpg","dff0a70c34f0081ee37328ee30887af2e54debf95e33b0e576fccb39804698f2","..1.. ..... .121. ..1.."],
+    ["f0417_m1_r4_scout_enemy_item.jpg","627f9af9212a417425f9dd025a397e72a20a3c1719809cb9032eada4a7d97f26","..1.. ..... .12.2 ..1.."],
+    ["f0444_m1_r5_scout_enemy_item.jpg","efce50977924ffcb6b9277519062262023b26d6243db7a272905a99865aa34d2","..2.. ..... ..... 21.13"],
+    ["f0475_m1_r5_scout_enemy_item.jpg","9c4b0d7884b82cd67ed060bead3417b361f6d80ddcb2e81e47f24f92f5641c9e","..1.. .2... ..... 12.23"]
+  ]
+}

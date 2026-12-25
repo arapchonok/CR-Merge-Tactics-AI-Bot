@@ -1,0 +1,93 @@
+{
+  "session_rec12/0/3": {
+    "frame": "frames/f0029_m0_r3_battle_start.jpg",
+    "after": "frames/f0031_m0_r4_scout_enemy_item.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 0,
+    "enemy_slot_after": 3,
+    "enemy_hp_before": 10,
+    "enemy_hp_after": 2
+  },
+  "session_rec12/1/1": {
+    "frame": "frames/f0104_m1_r1_battle_start.jpg",
+    "after": "frames/f0106_m1_r2_scout_enemy_item.jpg",
+    "outcome": "loss",
+    "enemy_slot_before": 2,
+    "enemy_slot_after": 0,
+    "enemy_hp_before": 10,
+    "enemy_hp_after": 10
+  },
+  "session_rec12/2/3": {
+    "frame": "frames/f0161_m2_r3_battle_start.jpg",
+    "after": "frames/f0163_m2_r4_unknown_unit.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 2,
+    "enemy_slot_after": 2,
+    "enemy_hp_before": 6,
+    "enemy_hp_after": 2
+  },
+  "session_rec12/3/1": {
+    "frame": "frames/f0211_m3_r1_battle_start.jpg",
+    "after": "frames/f0213_m3_r2_unknown_unit.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 3,
+    "enemy_slot_after": 3,
+    "enemy_hp_before": 10,
+    "enemy_hp_after": 7
+  },
+  "session_rec12/4/1": {
+    "frame": "frames/f0293_m4_r1_battle_start.jpg",
+    "after": "frames/f0295_m4_r2_round_deploy_end.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 3,
+    "enemy_slot_after": null,
+    "enemy_hp_before": 10,
+    "enemy_hp_after": null,
+    "note": "Both Kings finish below 10 HP (8 and 7). The opposing King started at 10. Portrait partly obscured."
+  },
+  "session_rec14/0/1": {
+    "frame": "frames/f0012_m0_r1_battle_start.jpg",
+    "after": "frames/f0025_m0_r2_deploy.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 3,
+    "enemy_slot_after": 2,
+    "enemy_hp_before": 12,
+    "enemy_hp_after": 10
+  },
+  "session_rec14/0/3": {
+    "frame": "frames/f0094_m0_r3_battle_start.jpg",
+    "after": "frames/f0120_m0_r4_deploy.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 1,
+    "enemy_slot_after": 2,
+    "enemy_hp_before": 10,
+    "enemy_hp_after": 5
+  },
+  "session_rec14/2/1": {
+    "frame": "frames/f0667_m2_r1_battle_start.jpg",
+    "after": "frames/f0677_m2_r2_deploy.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 3,
+    "enemy_slot_after": 0,
+    "enemy_hp_before": 12,
+    "enemy_hp_after": 10
+  },
+  "session_rec14/3/1": {
+    "frame": "frames/f0933_m3_r1_battle_start.jpg",
+    "after": "frames/f0946_m3_r2_deploy.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 3,
+    "enemy_slot_after": 3,
+    "enemy_hp_before": 10,
+    "enemy_hp_after": 7
+  },
+  "session_rec14/3/2": {
+    "frame": "frames/f0973_m3_r2_battle_start.jpg",
+    "after": "frames/f0986_m3_r3_deploy.jpg",
+    "outcome": "win",
+    "enemy_slot_before": 2,
+    "enemy_slot_after": 3,
+    "enemy_hp_before": 9,
+    "enemy_hp_after": 5
+  }
+}

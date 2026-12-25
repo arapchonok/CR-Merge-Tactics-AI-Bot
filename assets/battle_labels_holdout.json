@@ -1,0 +1,3731 @@
+{
+ "session_rec23/0/1": {
+  "session": "session_rec23",
+  "match_generation": 0,
+  "round": 1,
+  "frame": "frames/f0020_m0_r1_battle_start.jpg",
+  "sha256": "34977fdfaf4aa23c747f6c439aca2d541038415c8a2844841ed09fb7b26e2435",
+  "enemy_ruler": "royale_king",
+  "board": {
+   "3,1": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "3,1": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0034_m0_r2_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 1,
+   "own_slot_after": 0,
+   "enemy_slot_before": 2,
+   "enemy_slot_after": 3,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f0020_m0_r1_battle_start.jpg": "34977fdfaf4aa23c747f6c439aca2d541038415c8a2844841ed09fb7b26e2435",
+    "frames/f0034_m0_r2_deploy.jpg": "c567d7422a1bd25331d9bc156f6ea0116c380ffd773e286f4e693ff1b932456f"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0007_m0_r1_scout_enemy_item.jpg",
+    "sha256": "f48b2006607effefc0151625b59318c5a6e997d924c7aae495e5ce648539114a"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0022_m0_r1_battle.jpg",
+    "sha256": "3469232dd3fc08a4c8da442a7972d9c64d1c23b706d087d2e1b9545ebcb55632"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/0/2": {
+  "session": "session_rec23",
+  "match_generation": 0,
+  "round": 2,
+  "frame": "frames/f0061_m0_r2_battle_start.jpg",
+  "sha256": "a01695e8fbb6ea3652a3c0e86d447d7bedc49ae9b62f62d55de9a403fec3a2f1",
+  "enemy_ruler": "goblin_queen",
+  "board": {
+   "2,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "magic_archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "2,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "magic_archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 9,
+  "enemy_hp_after": 5,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": true,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0081_m0_r3_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 2,
+   "enemy_slot_after": 3,
+   "enemy_hp_before": 9,
+   "enemy_hp_after": 5,
+   "sha256": {
+    "frames/f0061_m0_r2_battle_start.jpg": "a01695e8fbb6ea3652a3c0e86d447d7bedc49ae9b62f62d55de9a403fec3a2f1",
+    "frames/f0081_m0_r3_deploy.jpg": "a31e0917c5030a963e4a2e646e78b309cdd96a315eb5ca918f70fe2b62f8ed06"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0041_m0_r2_scout_enemy_item.jpg",
+    "sha256": "43fbbd669406fc762d58b842714599d6ceacf531d09fd5f2605fe0f1cfa04add"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0063_m0_r2_battle.jpg",
+    "sha256": "ed3f4e95a779d4a109992014a197d4a18c1396f78b81d44cb0383318ebb5760a"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/0/3": {
+  "session": "session_rec23",
+  "match_generation": 0,
+  "round": 3,
+  "frame": "frames/f0104_m0_r3_battle_start.jpg",
+  "sha256": "10d863baf846b30505cfcc56345157ea7ebe9b410a752f93a3f01d420c841487",
+  "enemy_ruler": "royale_king",
+  "board": {
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,2": {
+    "troop_id": "boss_bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,2": {
+    "troop_id": "boss_bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 7,
+  "enemy_hp_after": 4,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": true,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0115_m0_r4_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 7,
+   "enemy_hp_after": 4,
+   "sha256": {
+    "frames/f0104_m0_r3_battle_start.jpg": "10d863baf846b30505cfcc56345157ea7ebe9b410a752f93a3f01d420c841487",
+    "frames/f0115_m0_r4_deploy.jpg": "f2d5821c8e443f003379868d4ce880336a438f7995ae5f4e908d559e5ca0ed4c"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0095_m0_r3_scout_enemy_item.jpg",
+    "sha256": "7069de63f8fbe8804b27c150efec7e9af335348b9b0549c14e029100c2f81277"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0106_m0_r3_battle.jpg",
+    "sha256": "9396ebdd60c54b386566f04fe5bc884a7e267cb35d5fb15256708cf6cdc67b0d"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/0/4": {
+  "session": "session_rec23",
+  "match_generation": 0,
+  "round": 4,
+  "frame": "frames/f0155_m0_r4_battle_start.jpg",
+  "sha256": "5f0b8e9a9f6cbe6894fc244154a3c18fc047f35283d34453db8b7c3538abc6b6",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,2": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,0": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "firecracker",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,0": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "firecracker",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 6,
+  "enemy_hp_after": 2,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0167_m0_r5_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 6,
+   "enemy_hp_after": 2,
+   "sha256": {
+    "frames/f0155_m0_r4_battle_start.jpg": "5f0b8e9a9f6cbe6894fc244154a3c18fc047f35283d34453db8b7c3538abc6b6",
+    "frames/f0167_m0_r5_deploy.jpg": "2436581fd0f02526117429c32d1923d4fa41c70ef03294c33d76610b7ddba8fb"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0146_m0_r4_scout_enemy_item.jpg",
+    "sha256": "c100a3d7af9b3b182045d1d4c0c91fc3571b58f7c167ede5e5b9858d4186003d"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0157_m0_r4_battle.jpg",
+    "sha256": "d7dc80f4bd07d9e8312792354c6a3a211d05d34c02337358eb5867c54aefb7e6"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/0/6": {
+  "session": "session_rec23",
+  "match_generation": 0,
+  "round": 6,
+  "frame": "frames/f0257_m0_r6_battle_start.jpg",
+  "sha256": "5018701774e51c736bb183e7753cf3e422abf805657b1fb68d35f7709753018a",
+  "enemy_ruler": "royale_king",
+  "board": {
+   "0,0": {
+    "troop_id": "boss_bandit",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant_skeleton",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 3,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,0": {
+    "troop_id": "boss_bandit",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant_skeleton",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 3,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 10,
+  "hp_after": 6,
+  "hp_delta": -4,
+  "enemy_hp_before": 4,
+  "enemy_hp_after": 4,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0273_m0_r7_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 6,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 4,
+   "enemy_hp_after": 4,
+   "sha256": {
+    "frames/f0257_m0_r6_battle_start.jpg": "5018701774e51c736bb183e7753cf3e422abf805657b1fb68d35f7709753018a",
+    "frames/f0273_m0_r7_deploy.jpg": "2f438f7b844686ad803c8ef8f6574e42bcdf3bccc7fd75521171f6ecbc2ace7a"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0248_m0_r6_scout_enemy_item.jpg",
+    "sha256": "799f35b111ce936248944c37ffdaddcf4045512e30178e9430e2b83f1d1e7354"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0259_m0_r6_orb.jpg",
+    "sha256": "8b0fa7d1a5a0ec1f8fb19fe1b9704ea860485f146f92392902749267ea9ffd8b"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/0/7": {
+  "session": "session_rec23",
+  "match_generation": 0,
+  "round": 7,
+  "frame": "frames/f0321_m0_r7_battle_start.jpg",
+  "sha256": "486f6e242c56a62162d74c30b842e45397c7b86b30dd78a9584e1b107c6f970d",
+  "enemy_ruler": "royale_king",
+  "board": {
+   "0,0": {
+    "troop_id": "boss_bandit",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant_skeleton",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 3,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,0": {
+    "troop_id": "boss_bandit",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant_skeleton",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 3,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 6,
+  "hp_after": 3,
+  "hp_delta": -3,
+  "enemy_hp_before": 4,
+  "enemy_hp_after": 4,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0342_m0_r8_deploy.jpg",
+   "hp_before": 6,
+   "hp_after": 3,
+   "own_slot_before": 0,
+   "own_slot_after": 1,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 0,
+   "enemy_hp_before": 4,
+   "enemy_hp_after": 4,
+   "sha256": {
+    "frames/f0321_m0_r7_battle_start.jpg": "486f6e242c56a62162d74c30b842e45397c7b86b30dd78a9584e1b107c6f970d",
+    "frames/f0342_m0_r8_deploy.jpg": "cbba25538aa7bf2f2ac3e531f96f0298b32a151d15b3f7c1183362f335cada59"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0311_m0_r7_scout_enemy_item.jpg",
+    "sha256": "9e9a6c52622fd61db6747592ebde5c13dee0b9f340fbdb8615ce124762d31611"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0323_m0_r7_orb.jpg",
+    "sha256": "e094ebf4a23d2fd0abb3bb77eec110a8a1db85d185883a7e78709e2022f9ca74"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/1/1": {
+  "session": "session_rec23",
+  "match_generation": 1,
+  "round": 1,
+  "frame": "frames/f0425_m1_r1_battle_start.jpg",
+  "sha256": "a947b05b36d91307cb0cf76b4e6966b920f79b8cbb702682ea2a930912891307",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 8,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0435_m1_r2_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 2,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 8,
+   "sha256": {
+    "frames/f0425_m1_r1_battle_start.jpg": "a947b05b36d91307cb0cf76b4e6966b920f79b8cbb702682ea2a930912891307",
+    "frames/f0435_m1_r2_deploy.jpg": "fd2b0ef6a53080c5a2e1f5f149196fcd2020d696f9d092bd274fb7b45c50439d"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0414_m1_r1_scout_enemy_item.jpg",
+    "sha256": "df3f5963c08c23bfe36cf5c8d5a2a453477c8c1f6719c7f04fde7fd5475e18e8"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0427_m1_r1_battle.jpg",
+    "sha256": "369a3d1a28f40db74c320b105dbcd59108ff6df10fba94c41996b46445b65664"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/1/3": {
+  "session": "session_rec23",
+  "match_generation": 1,
+  "round": 3,
+  "frame": "frames/f0491_m1_r3_battle_start.jpg",
+  "sha256": "911ee86673f61b8a4907868cb1fc8af941775cabb0671dd383683b75c3204ffe",
+  "enemy_ruler": "spirit_empress",
+  "board": {
+   "0,1": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 9,
+  "hp_after": 9,
+  "hp_delta": 0,
+  "enemy_hp_before": 3,
+  "enemy_hp_after": 0,
+  "enemy_eliminated": true,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0504_m1_r4_deploy.jpg",
+   "hp_before": 9,
+   "hp_after": 9,
+   "own_slot_before": 1,
+   "own_slot_after": 0,
+   "enemy_slot_before": 3,
+   "enemy_slot_after": 3,
+   "enemy_hp_before": 3,
+   "enemy_hp_after": 0,
+   "sha256": {
+    "frames/f0491_m1_r3_battle_start.jpg": "911ee86673f61b8a4907868cb1fc8af941775cabb0671dd383683b75c3204ffe",
+    "frames/f0504_m1_r4_deploy.jpg": "aed61423147144ebd471084e67f96ac8ea696e916df0596615878714690c0b3b"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0481_m1_r3_scout_enemy_item.jpg",
+    "sha256": "f1e9d36b87410d24bb880819411ad32dabe1c349f1e1f801e440381dd7617415"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0493_m1_r3_battle.jpg",
+    "sha256": "61b4b81fd1af854508bbe9400e3b40672cd25446a5b8934d1b36bf71970fc47a"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/1/5": {
+  "session": "session_rec23",
+  "match_generation": 1,
+  "round": 5,
+  "frame": "frames/f0595_m1_r5_battle_start.jpg",
+  "sha256": "9eacc651b30d41dfc5a8237726b535d751ccf68f3daf668a417c228f254dacfa",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,1": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,1": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "spear_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,4": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,1": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "spear_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,4": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 9,
+  "hp_after": 2,
+  "hp_delta": -7,
+  "enemy_hp_before": 8,
+  "enemy_hp_after": 8,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0606_m1_r6_unknown_unit.jpg",
+   "hp_before": 9,
+   "hp_after": 2,
+   "own_slot_before": 0,
+   "own_slot_after": 1,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 0,
+   "enemy_hp_before": 8,
+   "enemy_hp_after": 8,
+   "sha256": {
+    "frames/f0595_m1_r5_battle_start.jpg": "9eacc651b30d41dfc5a8237726b535d751ccf68f3daf668a417c228f254dacfa",
+    "frames/f0606_m1_r6_unknown_unit.jpg": "ed9ffcd8313eeca43a84344c5e071c582fa9a5da6982847b54412d885c3b769f"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0583_m1_r5_scout_enemy_item.jpg",
+    "sha256": "83f32dd583f3e0e29ea46571dd1a1b66c944b740f0f3eceeb3fcb18a0ac84dba"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0597_m1_r5_battle.jpg",
+    "sha256": "43ed13c55eb551bdfe1a692d2e80052247749e1ae255bf981722ef170c42801e"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/2/1": {
+  "session": "session_rec23",
+  "match_generation": 2,
+  "round": 1,
+  "frame": "frames/f0750_m2_r1_battle_start.jpg",
+  "sha256": "382b2964ce069e87ddbf0e2c384b45428885b86da1423650c121d473a0a75be5",
+  "enemy_ruler": "royale_king",
+  "board": {
+   "2,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "2,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0770_m2_r2_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 2,
+   "own_slot_after": 0,
+   "enemy_slot_before": 3,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f0750_m2_r1_battle_start.jpg": "382b2964ce069e87ddbf0e2c384b45428885b86da1423650c121d473a0a75be5",
+    "frames/f0770_m2_r2_deploy.jpg": "b9f56b458cf27e8915e5f30c159d82de57973b4aef1513cde744e88a6ff1ee80"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0742_m2_r1_scout_enemy_item.jpg",
+    "sha256": "e4e94d8d126d0a6686c3e0a765972ed92cbf97f128feeefe4185d71296684f74"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0752_m2_r1_battle.jpg",
+    "sha256": "a958adcaa22a612b7933a8dedefc27a17789091818f223940afd364180185bb5"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/2/3": {
+  "session": "session_rec23",
+  "match_generation": 2,
+  "round": 3,
+  "frame": "frames/f0828_m2_r3_battle_start.jpg",
+  "sha256": "ccd34a90217505301e48cdb02bd78eb5ad0d1c38b4a69fe1a5e84a7d1a2f040f",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,2": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 10,
+  "hp_after": 7,
+  "hp_delta": -3,
+  "enemy_hp_before": 7,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0837_m2_r4_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 7,
+   "own_slot_before": 0,
+   "own_slot_after": 1,
+   "enemy_slot_before": 2,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 7,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f0828_m2_r3_battle_start.jpg": "ccd34a90217505301e48cdb02bd78eb5ad0d1c38b4a69fe1a5e84a7d1a2f040f",
+    "frames/f0837_m2_r4_deploy.jpg": "8e13b253be81feb482ecf1156b5f9aadc01f03ddabdd5346b954ac6a2083155d"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0819_m2_r3_scout_enemy_item.jpg",
+    "sha256": "e59828da7d301643a8c31379acb43b756bd6fd3248972f3e7299054f8244725a"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0830_m2_r3_battle.jpg",
+    "sha256": "d85bab067bed6c82667f6dc9c3013e589a987502c63b4aea28ec7040527b9469"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/2/4": {
+  "session": "session_rec23",
+  "match_generation": 2,
+  "round": 4,
+  "frame": "frames/f0870_m2_r4_battle_start.jpg",
+  "sha256": "8199cf30dd3fd707d4c095fcf7945d32227ec8f4090f3d072157ebc93d204d6d",
+  "enemy_ruler": "dagger_duchess",
+  "board": {
+   "0,2": {
+    "troop_id": "dark_prince",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mini_pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,0": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,4": {
+    "troop_id": "firecracker",
+    "stars": 2,
+    "has_item": true,
+    "item_id": "dagger"
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "dark_prince",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mini_pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,0": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,4": {
+    "troop_id": "firecracker",
+    "stars": 2,
+    "has_item": true,
+    "item_id": "dagger"
+   }
+  },
+  "outcome": "win",
+  "hp_before": 7,
+  "hp_after": 7,
+  "hp_delta": 0,
+  "enemy_hp_before": 8,
+  "enemy_hp_after": 5,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0886_m2_r5_deploy.jpg",
+   "hp_before": 7,
+   "hp_after": 7,
+   "own_slot_before": 1,
+   "own_slot_after": 0,
+   "enemy_slot_before": 0,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 8,
+   "enemy_hp_after": 5,
+   "sha256": {
+    "frames/f0870_m2_r4_battle_start.jpg": "8199cf30dd3fd707d4c095fcf7945d32227ec8f4090f3d072157ebc93d204d6d",
+    "frames/f0886_m2_r5_deploy.jpg": "b2c0a7461d24fd4fff26d1da60be5358591b60641f13281bb556d22f7a2b365e"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0861_m2_r4_scout_enemy_item.jpg",
+    "sha256": "22e165b6f293b8a584fbaa9d9a06b0ef92663ec23bce0dc7ea98d74f3e9f0847"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0872_m2_r4_battle.jpg",
+    "sha256": "4e5eaa771301b020e5213c0ef733e9a19a1779ce2c5b19a50a35b1a845da5925"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/2/5": {
+  "session": "session_rec23",
+  "match_generation": 2,
+  "round": 5,
+  "frame": "frames/f0920_m2_r5_battle_start.jpg",
+  "sha256": "a5c82dff526843cc65c1a9297a0c6c4a6165036720a2df3d3868e811e5ed9716",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,1": {
+    "troop_id": "skeleton_king",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "skeleton_king",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "bomber",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 7,
+  "hp_after": 1,
+  "hp_delta": -6,
+  "enemy_hp_before": 7,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f0933_m2_r6_deploy.jpg",
+   "hp_before": 7,
+   "hp_after": 1,
+   "own_slot_before": 0,
+   "own_slot_after": 2,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 0,
+   "enemy_hp_before": 7,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f0920_m2_r5_battle_start.jpg": "a5c82dff526843cc65c1a9297a0c6c4a6165036720a2df3d3868e811e5ed9716",
+    "frames/f0933_m2_r6_deploy.jpg": "ef94815538612601f28190ad1cbdbde1a94e59b926a0be748afcdf6cb56f7a14"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f0909_m2_r5_scout_enemy_item.jpg",
+    "sha256": "1c5232a871f18fd28dbc42c722537f6e50604724c81df7e5a57c148f2221961e"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f0922_m2_r5_battle.jpg",
+    "sha256": "bfda5f88f402def6b8fc6bc9d2f4bf37084d137a656483460e69af6ac00916d9"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/5/2": {
+  "session": "session_rec23",
+  "match_generation": 5,
+  "round": 2,
+  "frame": "frames/f1115_m5_r2_battle_start.jpg",
+  "sha256": "0bdc36d5a607c46c7d2c755b6d6c997c9c261bf2ff813b22a8c3ef9250623132",
+  "enemy_ruler": "dagger_duchess",
+  "board": {
+   "0,0": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": true,
+    "item_id": "dagger"
+   },
+   "0,1": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,0": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": true,
+    "item_id": "dagger"
+   },
+   "0,1": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 8,
+  "enemy_hp_after": 6,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1125_m5_r3_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 3,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 8,
+   "enemy_hp_after": 6,
+   "sha256": {
+    "frames/f1115_m5_r2_battle_start.jpg": "0bdc36d5a607c46c7d2c755b6d6c997c9c261bf2ff813b22a8c3ef9250623132",
+    "frames/f1125_m5_r3_deploy.jpg": "c8b3fd02c8d5626ce1d9f8cbeb7bc364ca7600f3d409799f418c0b2dd86a2fb7"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1094_m5_r2_scout_enemy_item.jpg",
+    "sha256": "66d7634f85c899e03293b33732722a5603bc37608a129c7375213cfabe3a146e"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1117_m5_r2_orb.jpg",
+    "sha256": "4927daac138f2159a6019d597990acea2e465c97fafde050a2dceb440d092c57"
+   }
+  ],
+  "notes": "",
+  "our_items": {
+   "0,1": "dagger"
+  }
+ },
+ "session_rec23/5/3": {
+  "session": "session_rec23",
+  "match_generation": 5,
+  "round": 3,
+  "frame": "frames/f1163_m5_r3_battle_start.jpg",
+  "sha256": "ecc3de769efc906d93e984742c5e0afe05de2c7af4c3a860f01776d89a8eb1c8",
+  "enemy_ruler": "battle_machine",
+  "board": {
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "golden_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "x_bow",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "tesla",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "golden_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "x_bow",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "tesla",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 5,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1183_m5_r4_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 5,
+   "sha256": {
+    "frames/f1163_m5_r3_battle_start.jpg": "ecc3de769efc906d93e984742c5e0afe05de2c7af4c3a860f01776d89a8eb1c8",
+    "frames/f1183_m5_r4_deploy.jpg": "a203cfef7fa6412a35f5e57b3b04cb0d2763486f832d063ddf082d6edb0a9422"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1153_m5_r3_scout_enemy_item.jpg",
+    "sha256": "daa463390ffc6969fb135bde4d4eb463cc5c469d81dde504ef7d88a22462c204"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1165_m5_r3_orb.jpg",
+    "sha256": "40a1871c58363e3f05b3764442dc9a17930d927ef4bffcd01b89ab7b2b013beb"
+   }
+  ],
+  "notes": "",
+  "our_items": {
+   "0,1": "dagger"
+  }
+ },
+ "session_rec23/5/4": {
+  "session": "session_rec23",
+  "match_generation": 5,
+  "round": 4,
+  "frame": "frames/f1233_m5_r4_battle_start.jpg",
+  "sha256": "450dc9b59ce2474b3baff493b2b746dded0b961167d6faf1a6989871ebdf17a8",
+  "enemy_ruler": "dagger_duchess",
+  "board": {
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "pekka",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": true,
+    "item_id": "dagger"
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "pekka",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": true,
+    "item_id": "dagger"
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 6,
+  "enemy_hp_after": 1,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1250_m5_r5_unknown_unit.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 6,
+   "enemy_hp_after": 1,
+   "sha256": {
+    "frames/f1233_m5_r4_battle_start.jpg": "450dc9b59ce2474b3baff493b2b746dded0b961167d6faf1a6989871ebdf17a8",
+    "frames/f1250_m5_r5_unknown_unit.jpg": "8dbf0f896531babe53e23278f64a4f6840340f0d81f282995e715d52c3f17e59"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1221_m5_r4_scout_enemy_item.jpg",
+    "sha256": "4098d678227fc425cbfcdeb74aed6c79e1797b2f7c1e61989e3e41959b0781f4"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1235_m5_r4_orb.jpg",
+    "sha256": "e4c5deeec7c14327e70d93e4334a6582a89137968c80120924678de3ff64c81e"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/5/5": {
+  "session": "session_rec23",
+  "match_generation": 5,
+  "round": 5,
+  "frame": "frames/f1302_m5_r5_battle_start.jpg",
+  "sha256": "556bab14cf5da32e16f3a70246501c285411c70783b97b13704c0d1f5edf9145",
+  "enemy_ruler": "battle_machine",
+  "board": {
+   "0,1": {
+    "troop_id": "giant",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "golden_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "x_bow",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "tesla",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "mortar",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "princess",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "giant",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "golden_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "x_bow",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "tesla",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "mortar",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "princess",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 5,
+  "enemy_hp_after": 2,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1324_m5_r6_unknown_unit.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 5,
+   "enemy_hp_after": 2,
+   "sha256": {
+    "frames/f1302_m5_r5_battle_start.jpg": "556bab14cf5da32e16f3a70246501c285411c70783b97b13704c0d1f5edf9145",
+    "frames/f1324_m5_r6_unknown_unit.jpg": "cb7cc96d35102dca3f68a740678d60cc0c2965e60df08e2f15344b528b0baf1f"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1291_m5_r5_scout_enemy_item.jpg",
+    "sha256": "5cacdf4a43c4b46f3b495dd4a304aa225f5f2a07e82990c977a78038ab5b0df8"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1304_m5_r5_orb.jpg",
+    "sha256": "15f6d29fc533bdfde02852299c9a6a7329a6fdbbb35bd0163529b08ba944ea6d"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/5/6": {
+  "session": "session_rec23",
+  "match_generation": 5,
+  "round": 6,
+  "frame": "frames/f1379_m5_r6_battle_start.jpg",
+  "sha256": "978df380f730db8594d889658d0b43cf5addad7611c5064af1ca31d4a2d1871e",
+  "enemy_ruler": "dagger_duchess",
+  "board": {
+   "0,0": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": true
+   },
+   "0,1": {
+    "troop_id": "dark_prince",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "pekka",
+    "stars": 3,
+    "has_item": true,
+    "item_id": "dagger"
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,0": {
+    "troop_id": "knight",
+    "stars": 3,
+    "has_item": true
+   },
+   "0,1": {
+    "troop_id": "dark_prince",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "valkyrie",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "pekka",
+    "stars": 3,
+    "has_item": true,
+    "item_id": "dagger"
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 1,
+  "enemy_hp_after": 0,
+  "enemy_eliminated": true,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1394_m5_r7_unknown_unit.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 2,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 1,
+   "enemy_hp_after": 0,
+   "sha256": {
+    "frames/f1379_m5_r6_battle_start.jpg": "978df380f730db8594d889658d0b43cf5addad7611c5064af1ca31d4a2d1871e",
+    "frames/f1394_m5_r7_unknown_unit.jpg": "da3f008d066e5952e2af9e70c0349f14512bb78848bfec6d912086d5b13fc977"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1369_m5_r6_scout_enemy_item.jpg",
+    "sha256": "cae647cf9223d98e15b69327f370517dbb6cdfb7de63e773796d8fdc47dc12c5"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1381_m5_r6_orb.jpg",
+    "sha256": "fe332c8909ceece2fff382ffb60cf8e17b1c1d57f3b0ca46809c1d80a6127e69"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/6/1": {
+  "session": "session_rec23",
+  "match_generation": 6,
+  "round": 1,
+  "frame": "frames/f1479_m6_r1_battle_start.jpg",
+  "sha256": "813761f32dd347fe79c8e593cde93c50537c0bff21056079a594edc964df73b6",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,0": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,0": {
+    "troop_id": "royal_ghost",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1502_m6_r2_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 1,
+   "own_slot_after": 1,
+   "enemy_slot_before": 0,
+   "enemy_slot_after": 3,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f1479_m6_r1_battle_start.jpg": "813761f32dd347fe79c8e593cde93c50537c0bff21056079a594edc964df73b6",
+    "frames/f1502_m6_r2_deploy.jpg": "2071f007e8a0def905ae77e4c0fd9de69ed9fedd01ae299a05a243abe39a62a3"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1469_m6_r1_scout_enemy_item.jpg",
+    "sha256": "725415f2f6036985a0800900524f5e3c8bf0e2af2774e325f329651f2c2694f5"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1481_m6_r1_battle.jpg",
+    "sha256": "6d16e96f5faab804abd8e90605a82a265872984bdab5ecfe6ffb0643126f0d67"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/6/2": {
+  "session": "session_rec23",
+  "match_generation": 6,
+  "round": 2,
+  "frame": "frames/f1518_m6_r2_battle_start.jpg",
+  "sha256": "e659245d15276c5ed86c288eb6623d046cec908bb8d04de872e6e39f0166d039",
+  "enemy_ruler": "goblin_queen",
+  "board": {
+   "2,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "2,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 12,
+  "enemy_hp_after": 8,
+  "enemy_eliminated": false,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1551_m6_r3_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 1,
+   "own_slot_after": 0,
+   "enemy_slot_before": 0,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 12,
+   "enemy_hp_after": 8,
+   "sha256": {
+    "frames/f1518_m6_r2_battle_start.jpg": "e659245d15276c5ed86c288eb6623d046cec908bb8d04de872e6e39f0166d039",
+    "frames/f1551_m6_r3_deploy.jpg": "75e9dec396671d809e735852447c4a1384e14de962632b0ea5d53f45a764ecf8"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1496_m6_r2_scout_enemy_item.jpg",
+    "sha256": "d15a623125f4d83df44886905726ddc2c4ac162917e14b055d3c2e4b0dbbdc5d"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1520_m6_r2_battle.jpg",
+    "sha256": "56551b5beaa82e0576dd00e3ac88131a115ad84f1dd86071315a1b649ee0cd96"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/6/3": {
+  "session": "session_rec23",
+  "match_generation": 6,
+  "round": 3,
+  "frame": "frames/f1581_m6_r3_battle_start.jpg",
+  "sha256": "56693e0b46d57e31e557f765edc49bb67ffb60899a0ae943d9f6f75a73ead8bd",
+  "enemy_ruler": "spirit_empress",
+  "board": {
+   "0,0": {
+    "troop_id": "stab_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,0": {
+    "troop_id": "stab_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,4": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 4,
+  "enemy_hp_after": 0,
+  "enemy_eliminated": true,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1597_m6_r4_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 3,
+   "enemy_slot_after": 3,
+   "enemy_hp_before": 4,
+   "enemy_hp_after": 0,
+   "sha256": {
+    "frames/f1581_m6_r3_battle_start.jpg": "56693e0b46d57e31e557f765edc49bb67ffb60899a0ae943d9f6f75a73ead8bd",
+    "frames/f1597_m6_r4_deploy.jpg": "6a3173a39d4740732efdbc4e4e889c2687c26c4f72ce1739f737a7123c38f9d7"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1572_m6_r3_scout_enemy_item.jpg",
+    "sha256": "998d1b9516866ea312fd5a972f7014f1e1e2cc4f79b0c5e0638b02fb17d5d5a6"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1583_m6_r3_battle.jpg",
+    "sha256": "b44ddf1e79fa853c7f24abb689b788afe30964906a8fdb3473978979a5acce75"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/6/4": {
+  "session": "session_rec23",
+  "match_generation": 6,
+  "round": 4,
+  "frame": "frames/f1626_m6_r4_battle_start.jpg",
+  "sha256": "aceb10a4efd6f048a7193f32ee193af8cf1ce3c49f80546bbf6c510060a52137",
+  "enemy_ruler": "goblin_queen",
+  "board": {
+   "2,0": {
+    "troop_id": "firecracker",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,1": {
+    "troop_id": "spear_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "2,0": {
+    "troop_id": "firecracker",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,1": {
+    "troop_id": "spear_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "2,2": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "2,3": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 2,
+  "enemy_hp_after": 0,
+  "enemy_eliminated": true,
+  "assisted": false,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1634_m6_r5_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 2,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 2,
+   "enemy_hp_after": 0,
+   "sha256": {
+    "frames/f1626_m6_r4_battle_start.jpg": "aceb10a4efd6f048a7193f32ee193af8cf1ce3c49f80546bbf6c510060a52137",
+    "frames/f1634_m6_r5_deploy.jpg": "84dc495286ea1bd7c7cd08f56f343895c97b041ad7598d63fe7d54387e0c9b33"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1618_m6_r4_scout_enemy_item.jpg",
+    "sha256": "03c8f3d954c5ac654bd0a1c1253c70c7970d6e6c2bd3994f8896d046ae816a06"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1628_m6_r4_battle.jpg",
+    "sha256": "6f9f014c76c5aafd420456aa5c167fd3499ccb6e8921c64b4bbcd8511958cf10"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/7/1": {
+  "session": "session_rec23",
+  "match_generation": 7,
+  "round": 1,
+  "frame": "frames/f1777_m7_r1_battle_start.jpg",
+  "sha256": "1419d34d9b1ff43a89ea4820e5123e6abdf35ce511211107b4cec97d0cf5e5cc",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,2": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "goblin_machine",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "firecracker",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "goblin_machine",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "firecracker",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 10,
+  "hp_after": 7,
+  "hp_delta": -3,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 10,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1783_m7_r2_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 7,
+   "own_slot_before": 2,
+   "own_slot_after": 3,
+   "enemy_slot_before": 0,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 10,
+   "sha256": {
+    "frames/f1777_m7_r1_battle_start.jpg": "1419d34d9b1ff43a89ea4820e5123e6abdf35ce511211107b4cec97d0cf5e5cc",
+    "frames/f1783_m7_r2_deploy.jpg": "6ee18774415a60b03cbdeff36f871e144f533283c030aebbaacc4d67ad7b7dec"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1766_m7_r1_scout_enemy_item.jpg",
+    "sha256": "785ea29f252c0cab19864fd4dc486f1d0583335252af2724a431aa6982e712b3"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1779_m7_r1_battle.jpg",
+    "sha256": "2811d4a245b80cfd1a07eebd3f84b50a3b363438d1c0ad39d62277f4a2f7cd48"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/7/2": {
+  "session": "session_rec23",
+  "match_generation": 7,
+  "round": 2,
+  "frame": "frames/f1806_m7_r2_battle_start.jpg",
+  "sha256": "7e960e2391b14fdc50965e5daccf48853391229d70a3052648a6fa13e9fb37ea",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 7,
+  "hp_after": 4,
+  "hp_delta": -3,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 10,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1816_m7_r3_deploy.jpg",
+   "hp_before": 7,
+   "hp_after": 4,
+   "own_slot_before": 3,
+   "own_slot_after": 2,
+   "enemy_slot_before": 0,
+   "enemy_slot_after": 0,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 10,
+   "sha256": {
+    "frames/f1806_m7_r2_battle_start.jpg": "7e960e2391b14fdc50965e5daccf48853391229d70a3052648a6fa13e9fb37ea",
+    "frames/f1816_m7_r3_deploy.jpg": "2fcbef62c743f875283adee24429c956eab6aa342ada2c8c47de120fbe7f7243"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1785_m7_r2_scout_enemy_item.jpg",
+    "sha256": "1dd9fd3be498b2a27c32f008924b04e87ae1884ef4950e28e4c7fe3c30271cd8"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1808_m7_r2_orb.jpg",
+    "sha256": "fd31a99392ba5a0972f2a732577eb43a00ae50976cf27504a53cb060667213ea"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/7/3": {
+  "session": "session_rec23",
+  "match_generation": 7,
+  "round": 3,
+  "frame": "frames/f1864_m7_r3_battle_start.jpg",
+  "sha256": "96c842c966a8fc1375460ee92fda93dab911bbf9f484eee339bcbd2100c9d7db",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,0": {
+    "troop_id": "mini_pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,1": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "pekka",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "golden_knight",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,0": {
+    "troop_id": "mini_pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,1": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "pekka",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "golden_knight",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 4,
+  "hp_after": 1,
+  "hp_delta": -3,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 10,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1881_m7_r4_deploy.jpg",
+   "hp_before": 4,
+   "hp_after": 1,
+   "own_slot_before": 2,
+   "own_slot_after": 2,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 10,
+   "sha256": {
+    "frames/f1864_m7_r3_battle_start.jpg": "96c842c966a8fc1375460ee92fda93dab911bbf9f484eee339bcbd2100c9d7db",
+    "frames/f1881_m7_r4_deploy.jpg": "bb6f2d6edbf27b3241aa97d0407dc5c6ba54f37e408d38f6580e1357b26dfde8"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1847_m7_r3_scout_enemy_item.jpg",
+    "sha256": "52463a80555dcc6dabaf126b38f1b0d82436975c13a68a7bf5dca7dce0cde644"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1867_m7_r3_orb.jpg",
+    "sha256": "aaff6d44dc0e10b89b577d5cd77e3b47bf661c82644118d385c7ada76c32ecfd"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/7/4": {
+  "session": "session_rec23",
+  "match_generation": 7,
+  "round": 4,
+  "frame": "frames/f1916_m7_r4_battle_start.jpg",
+  "sha256": "f17d05cca73d31630fe49285a05d315763738a13cc82cf476efdf68a323fdb24",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "goblin_machine",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "goblin_machine",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 1,
+  "hp_after": 1,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 6,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f1926_m7_r5_deploy.jpg",
+   "hp_before": 1,
+   "hp_after": 1,
+   "own_slot_before": 2,
+   "own_slot_after": 2,
+   "enemy_slot_before": 0,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 6,
+   "sha256": {
+    "frames/f1916_m7_r4_battle_start.jpg": "f17d05cca73d31630fe49285a05d315763738a13cc82cf476efdf68a323fdb24",
+    "frames/f1926_m7_r5_deploy.jpg": "b0f9d41f1c4190b61517e6f6e69f5dde557eb3e5f82be7d8955bf6650fbe6b90"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f1907_m7_r4_scout_enemy_item.jpg",
+    "sha256": "860788280cdcecc94b524c08318de74d550f15efe1e271ad264a71f3e6b462ca"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f1918_m7_r4_battle.jpg",
+    "sha256": "7d0262ef2d0f96508c928da6fdff2b901efc6beaa019b364811be4f490db592d"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/7/6": {
+  "session": "session_rec23",
+  "match_generation": 7,
+  "round": 6,
+  "frame": "frames/f2029_m7_r6_battle_start.jpg",
+  "sha256": "0f7178b3b291ef8594746b2a517b7b60fa9d9f0fcf0dddf3ef9998531eca8e31",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "goblin_machine",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "spear_goblin",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": true
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 3,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "goblin_machine",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "spear_goblin",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "magic_archer",
+    "stars": 2,
+    "has_item": true
+   }
+  },
+  "outcome": "win",
+  "hp_before": 1,
+  "hp_after": 1,
+  "hp_delta": 0,
+  "enemy_hp_before": 6,
+  "enemy_hp_after": 1,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2038_m7_r7_deploy.jpg",
+   "hp_before": 1,
+   "hp_after": 1,
+   "own_slot_before": 2,
+   "own_slot_after": 1,
+   "enemy_slot_before": 0,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 6,
+   "enemy_hp_after": 1,
+   "sha256": {
+    "frames/f2029_m7_r6_battle_start.jpg": "0f7178b3b291ef8594746b2a517b7b60fa9d9f0fcf0dddf3ef9998531eca8e31",
+    "frames/f2038_m7_r7_deploy.jpg": "d8da3cb35bdadddd2a766b7433cdcd59ac4ec10f52c254815442e010d78d36d6"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2019_m7_r6_scout_enemy_item.jpg",
+    "sha256": "3ff3d0ab223401f272f1b8228494fdc31a6fe3cf2cf079b90572bfd44cf87b2b"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2031_m7_r6_orb.jpg",
+    "sha256": "7c8c5dd0f21448a7b098bba9de121c31b4448fdf922f6c180879f09757d80dc7"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/9/1": {
+  "session": "session_rec23",
+  "match_generation": 9,
+  "round": 1,
+  "frame": "frames/f2176_m9_r1_battle_start.jpg",
+  "sha256": "61a1445ea9e207edd6dddeec8ab23d902e726d36cb52a599537a549b1c87bf1e",
+  "enemy_ruler": "dagger_duchess",
+  "board": {
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "3,0": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "dart_goblin",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2184_m9_r2_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 1,
+   "own_slot_after": 0,
+   "enemy_slot_before": 2,
+   "enemy_slot_after": 3,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f2176_m9_r1_battle_start.jpg": "61a1445ea9e207edd6dddeec8ab23d902e726d36cb52a599537a549b1c87bf1e",
+    "frames/f2184_m9_r2_deploy.jpg": "0e36336714ba8d1cd8122cefbdfa1a3e3fb4e4f70625005c9b863fd0868716b1"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2161_m9_r1_scout_enemy_item.jpg",
+    "sha256": "64daffe7a71b50eaeb43c071510e04ea2444976ad13957c9d80924b7a31d8d8c"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2178_m9_r1_battle.jpg",
+    "sha256": "b27da51f13934d7cf1478b4d064ed145819523bf522e662115f90b9dc000cd42"
+   }
+  ],
+  "notes": "",
+  "our_items": {
+   "3,2": "dagger"
+  }
+ },
+ "session_rec23/9/2": {
+  "session": "session_rec23",
+  "match_generation": 9,
+  "round": 2,
+  "frame": "frames/f2204_m9_r2_battle_start.jpg",
+  "sha256": "25912fae633a37158f5edcb060e012d2c4ab3c828c41c82964b5a7d5ed80a80f",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "2,3": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "2,3": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2212_m9_r3_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f2204_m9_r2_battle_start.jpg": "25912fae633a37158f5edcb060e012d2c4ab3c828c41c82964b5a7d5ed80a80f",
+    "frames/f2212_m9_r3_deploy.jpg": "06a122a3677a82a43fae04370d2aaf4376ae02c13a25be3dd38e36c41cbc24e9"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2188_m9_r2_scout_enemy_item.jpg",
+    "sha256": "938699d3f8420edcb366f55827932f92ba455fd3fda9ad28de347ffce92ac58b"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2206_m9_r2_battle.jpg",
+    "sha256": "67c2cc1636e225a653c8dd0af271c6fdeb1868e378d9f9aa081b86178ae2a793"
+   }
+  ],
+  "notes": "",
+  "our_items": {
+   "3,0": "valkyries_axe",
+   "3,2": "dagger"
+  }
+ },
+ "session_rec23/9/3": {
+  "session": "session_rec23",
+  "match_generation": 9,
+  "round": 3,
+  "frame": "frames/f2243_m9_r3_battle_start.jpg",
+  "sha256": "d837f865b937caf189b811b4ae01bf384654bd7b06db4c47acc2e31087b50bcd",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,1": {
+    "troop_id": "boss_bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "boss_bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "stab_goblin",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 7,
+  "enemy_hp_after": 2,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2253_m9_r4_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 3,
+   "enemy_hp_before": 7,
+   "enemy_hp_after": 2,
+   "sha256": {
+    "frames/f2243_m9_r3_battle_start.jpg": "d837f865b937caf189b811b4ae01bf384654bd7b06db4c47acc2e31087b50bcd",
+    "frames/f2253_m9_r4_deploy.jpg": "b580b9945712ade7c831c51f444d7e5533fb2730ae8cc2f76223d6a39e65265c"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2234_m9_r3_scout_enemy_item.jpg",
+    "sha256": "76d2cedee7e997c87aabc2b877e11cf6614bb2615826535ded60b45a5dbfe488"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2245_m9_r3_battle.jpg",
+    "sha256": "db75a5e03b23a33b134fd8016ccc87a900005327279526e60579f1dddc5e33e0"
+   }
+  ],
+  "notes": "",
+  "our_items": {
+   "3,0": "valkyries_axe",
+   "3,2": "dagger"
+  }
+ },
+ "session_rec23/9/4": {
+  "session": "session_rec23",
+  "match_generation": 9,
+  "round": 4,
+  "frame": "frames/f2298_m9_r4_battle_start.jpg",
+  "sha256": "8261861d00493588f93b1d3c1584314e21c9c15e34c6c096ebe76ea27421bb36",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,1": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "firecracker",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "knight",
+    "stars": 2,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,3": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "princess",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "musketeer",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "firecracker",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 10,
+  "hp_after": 7,
+  "hp_delta": -3,
+  "enemy_hp_before": 7,
+  "enemy_hp_after": 7,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": true,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2307_m9_r5_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 7,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 7,
+   "enemy_hp_after": 7,
+   "sha256": {
+    "frames/f2298_m9_r4_battle_start.jpg": "8261861d00493588f93b1d3c1584314e21c9c15e34c6c096ebe76ea27421bb36",
+    "frames/f2307_m9_r5_deploy.jpg": "3ca26d50496d58304acc9ff65a8bbd66b624d948ae9853a7c86ebbdedc0ac5b1"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2289_m9_r4_scout_enemy_item.jpg",
+    "sha256": "f424e6bbfd2393c25bd922c4de551c1a0c8fa673bf967d2dcef14c4169c0895f"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2300_m9_r4_battle.jpg",
+    "sha256": "c2114e2d225dd9d0b118098d996c0883b0f69976b074c75190af65fa6f5cbd21"
+   }
+  ],
+  "notes": "",
+  "our_items": {
+   "3,2": "dagger",
+   "3,4": "valkyries_axe"
+  }
+ },
+ "session_rec23/9/5": {
+  "session": "session_rec23",
+  "match_generation": 9,
+  "round": 5,
+  "frame": "frames/f2339_m9_r5_battle_start.jpg",
+  "sha256": "a442196c16934e8bc9493e1e73ae18a8d8fe87b27bd21f9dc8b8f953ee50c062",
+  "enemy_ruler": "dagger_duchess",
+  "board": {
+   "1,3": {
+    "troop_id": "dark_prince",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,1": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": true,
+    "item_id": "dagger"
+   }
+  },
+  "enemy_board": {
+   "1,3": {
+    "troop_id": "dark_prince",
+    "stars": 2,
+    "has_item": false
+   },
+   "2,1": {
+    "troop_id": "pekka",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,0": {
+    "troop_id": "dart_goblin",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "witch",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "musketeer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,4": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": true,
+    "item_id": "dagger"
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 7,
+  "hp_after": 3,
+  "hp_delta": -4,
+  "enemy_hp_before": 3,
+  "enemy_hp_after": 3,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2355_m9_r6_deploy.jpg",
+   "hp_before": 7,
+   "hp_after": 3,
+   "own_slot_before": 0,
+   "own_slot_after": 2,
+   "enemy_slot_before": 2,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 3,
+   "enemy_hp_after": 3,
+   "sha256": {
+    "frames/f2339_m9_r5_battle_start.jpg": "a442196c16934e8bc9493e1e73ae18a8d8fe87b27bd21f9dc8b8f953ee50c062",
+    "frames/f2355_m9_r6_deploy.jpg": "1bd21dade1c3feb7870c1047025385a4e735700512118fe67c79b18d8fec030d"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2333_m9_r5_scout_enemy_item.jpg",
+    "sha256": "d5cf343db2e1a1238b6019596b1f8f3d88dcdcf9ee648c6f9feaa3fe98fe6fc1"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2341_m9_r5_battle.jpg",
+    "sha256": "63b8793e0d1b30a0ba027e6aed1ec5d0b452e00700c0a948fa01644c51a29149"
+   }
+  ],
+  "notes": "",
+  "our_items": {
+   "3,2": "dagger",
+   "3,4": "valkyries_axe"
+  }
+ },
+ "session_rec23/10/1": {
+  "session": "session_rec23",
+  "match_generation": 10,
+  "round": 1,
+  "frame": "frames/f2492_m10_r1_battle_start.jpg",
+  "sha256": "e0bad58a5db23d8f57b86639ce2ceb85b2932db28b62b19a7bdc7a647ae77cf1",
+  "enemy_ruler": "goblin_queen",
+  "board": {
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 10,
+  "hp_after": 10,
+  "hp_delta": 0,
+  "enemy_hp_before": 12,
+  "enemy_hp_after": 9,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2512_m10_r2_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 10,
+   "own_slot_before": 1,
+   "own_slot_after": 0,
+   "enemy_slot_before": 3,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 12,
+   "enemy_hp_after": 9,
+   "sha256": {
+    "frames/f2492_m10_r1_battle_start.jpg": "e0bad58a5db23d8f57b86639ce2ceb85b2932db28b62b19a7bdc7a647ae77cf1",
+    "frames/f2512_m10_r2_deploy.jpg": "5d3db4290266db549db64c8a0940bc824ec7cbd0bc730c4a789845731ab9b681"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2479_m10_r1_scout_enemy_item.jpg",
+    "sha256": "51c387c64a8971980117efe86d406776f2ac084001de3029fe1fb146f79c65a1"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2494_m10_r1_orb.jpg",
+    "sha256": "f53e731e782b4fdccfb81c08070ec515241abbe9d3d1a8fc23b77962b8addd3f"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/10/2": {
+  "session": "session_rec23",
+  "match_generation": 10,
+  "round": 2,
+  "frame": "frames/f2531_m10_r2_battle_start.jpg",
+  "sha256": "4e5a5569c1685280423e886d2e19fe74e7497acb849d593d607d2fb63dacad32",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,1": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,1": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 10,
+  "hp_after": 7,
+  "hp_delta": -3,
+  "enemy_hp_before": 10,
+  "enemy_hp_after": 10,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2545_m10_r3_deploy.jpg",
+   "hp_before": 10,
+   "hp_after": 7,
+   "own_slot_before": 0,
+   "own_slot_after": 2,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 0,
+   "enemy_hp_before": 10,
+   "enemy_hp_after": 10,
+   "sha256": {
+    "frames/f2531_m10_r2_battle_start.jpg": "4e5a5569c1685280423e886d2e19fe74e7497acb849d593d607d2fb63dacad32",
+    "frames/f2545_m10_r3_deploy.jpg": "2c8e85d67d32ed4a5d802103b505b593e735052a09a4885a91630a6e67709627"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2509_m10_r2_scout_enemy_item.jpg",
+    "sha256": "70175edb620439f7b8181770355685d1b7c373d6e02deae6d4674839ec505ef4"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2533_m10_r2_orb.jpg",
+    "sha256": "6cee78e45a4508aa945db32bf27b3a577899aeb362f55b0fff0615d24ec20e6f"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/10/3": {
+  "session": "session_rec23",
+  "match_generation": 10,
+  "round": 3,
+  "frame": "frames/f2572_m10_r3_battle_start.jpg",
+  "sha256": "ae87584ab81c1185219bcdb80f6df1a269248732eebee000080e0c1a9fd1223b",
+  "enemy_ruler": "goblin_queen",
+  "board": {
+   "3,3": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "3,3": {
+    "troop_id": "giant",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 7,
+  "hp_after": 7,
+  "hp_delta": 0,
+  "enemy_hp_before": 9,
+  "enemy_hp_after": 4,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2614_m10_r4_deploy.jpg",
+   "hp_before": 7,
+   "hp_after": 7,
+   "own_slot_before": 2,
+   "own_slot_after": 1,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 2,
+   "enemy_hp_before": 9,
+   "enemy_hp_after": 4,
+   "sha256": {
+    "frames/f2572_m10_r3_battle_start.jpg": "ae87584ab81c1185219bcdb80f6df1a269248732eebee000080e0c1a9fd1223b",
+    "frames/f2614_m10_r4_deploy.jpg": "20d2a80f23f6eb76376fa321c4fc3bf8676753eae6df62e49a0bda65e0067161"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2562_m10_r3_scout_enemy_item.jpg",
+    "sha256": "964c93385075f2b19c6e3e54552ab1abe85ca0674f8c44728fe0bb3d8f43cf0d"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2574_m10_r3_battle.jpg",
+    "sha256": "793e07e424cb812f68fd6438b476644eca1814e77e13c653e129bd7ed70f5902"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/10/6": {
+  "session": "session_rec23",
+  "match_generation": 10,
+  "round": 6,
+  "frame": "frames/f2763_m10_r6_battle_start.jpg",
+  "sha256": "0c2846eb291e3c7eae190a190587589b2cd5126a8bb5451ab3b46fea324f3d04",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,1": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,1": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "boss_bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "archer_queen",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "trait_dummy",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,1": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "boss_bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "archer_queen",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "trait_dummy",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "win",
+  "hp_before": 7,
+  "hp_after": 7,
+  "hp_delta": 0,
+  "enemy_hp_before": 7,
+  "enemy_hp_after": 2,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2776_m10_r7_deploy.jpg",
+   "hp_before": 7,
+   "hp_after": 7,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 7,
+   "enemy_hp_after": 2,
+   "sha256": {
+    "frames/f2763_m10_r6_battle_start.jpg": "0c2846eb291e3c7eae190a190587589b2cd5126a8bb5451ab3b46fea324f3d04",
+    "frames/f2776_m10_r7_deploy.jpg": "7081348d6fa3c4a096c0fc70829387ef8c99e73db069e43bbec38b5499b70ba3"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2751_m10_r6_scout_enemy_item.jpg",
+    "sha256": "e4bf234c9e766d83807b7efef6f6e0ae75f2aaf85dae93810cd5c166bb01c82a"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2765_m10_r6_orb.jpg",
+    "sha256": "13699411ac20c513f5b4d4e1ee8e48215cc8ccb2086ea503334dfb0e06ca3864"
+   }
+  ],
+  "notes": ""
+ },
+ "session_rec23/10/7": {
+  "session": "session_rec23",
+  "match_generation": 10,
+  "round": 7,
+  "frame": "frames/f2832_m10_r7_battle_start.jpg",
+  "sha256": "9246510a649e7452fdb4a8166f9854122a40ba908017f89abf63df2c78457564",
+  "enemy_ruler": "elixir_loong",
+  "board": {
+   "0,1": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,1": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "boss_bandit",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "archer_queen",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "trait_dummy",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "enemy_board": {
+   "0,1": {
+    "troop_id": "valkyrie",
+    "stars": 1,
+    "has_item": false
+   },
+   "0,2": {
+    "troop_id": "giant",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,1": {
+    "troop_id": "mega_knight",
+    "stars": 1,
+    "has_item": false
+   },
+   "1,3": {
+    "troop_id": "boss_bandit",
+    "stars": 2,
+    "has_item": false
+   },
+   "1,4": {
+    "troop_id": "bandit",
+    "stars": 1,
+    "has_item": false
+   },
+   "3,1": {
+    "troop_id": "archer_queen",
+    "stars": 2,
+    "has_item": false
+   },
+   "3,2": {
+    "troop_id": "archer",
+    "stars": 3,
+    "has_item": false
+   },
+   "3,3": {
+    "troop_id": "trait_dummy",
+    "stars": 1,
+    "has_item": false
+   }
+  },
+  "outcome": "loss",
+  "hp_before": 7,
+  "hp_after": 5,
+  "hp_delta": -2,
+  "enemy_hp_before": 2,
+  "enemy_hp_after": 2,
+  "enemy_eliminated": false,
+  "assisted": true,
+  "manual_round": false,
+  "uncertain_cells": [],
+  "evidence": {
+   "after": "frames/f2847_m10_r8_deploy.jpg",
+   "hp_before": 7,
+   "hp_after": 5,
+   "own_slot_before": 0,
+   "own_slot_after": 0,
+   "enemy_slot_before": 1,
+   "enemy_slot_after": 1,
+   "enemy_hp_before": 2,
+   "enemy_hp_after": 2,
+   "sha256": {
+    "frames/f2832_m10_r7_battle_start.jpg": "9246510a649e7452fdb4a8166f9854122a40ba908017f89abf63df2c78457564",
+    "frames/f2847_m10_r8_deploy.jpg": "729eb121d918e541741e14f8c969c802f84e433fc48c3d8b27b80a1e2fca28a8"
+   }
+  },
+  "support": [
+   {
+    "role": "scout",
+    "file": "frames/f2817_m10_r7_scout_enemy_item.jpg",
+    "sha256": "76c263c5f43e4daa1e3a0b644440bab2c2fab79e5f9f5ead80c7eb5f14d02b2f"
+   },
+   {
+    "role": "battle_corroboration",
+    "file": "frames/f2834_m10_r7_orb.jpg",
+    "sha256": "90a1cfdfc54b34f5841041a55fe5b670d1824bec3ac4a8218795fdaeaccbce1d"
+   }
+  ],
+  "notes": ""
+ },
+ "rejected": [
+  {
+   "sample_id": "session_rec23/0/5",
+   "session": "session_rec23",
+   "match_generation": 0,
+   "round": 5,
+   "frame": "frames/f0198_m0_r5_battle_start.jpg",
+   "sha256": "9e37be133f6055c1b71ea45b32ca3572c044e35bf70b2b88258b905773bc0cc1",
+   "after": "frames/f0212_m0_r6_deploy.jpg",
+   "after_sha256": "2bd49b7b53f9ddcfc73b188776713a3099407ee54e9a68f5b549816fc53a350d",
+   "hp_before": 10,
+   "hp_after": 10,
+   "reject_reason": "target_already_eliminated",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/1/2",
+   "session": "session_rec23",
+   "match_generation": 1,
+   "round": 2,
+   "frame": "frames/f0457_m1_r2_battle_start.jpg",
+   "sha256": "7dcf44252e4583986b5460574f47b13cb946b6ef012b4590182810300e62ce24",
+   "after": "frames/f0464_m1_r3_deploy.jpg",
+   "after_sha256": "b7d11d16ee928be4afc54560353b39888dfd2ebdcf5189b82ae46a63c66c40c4",
+   "hp_before": 10,
+   "hp_after": 9,
+   "reject_reason": "charge_in_progress",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/1/4",
+   "session": "session_rec23",
+   "match_generation": 1,
+   "round": 4,
+   "frame": "frames/f0539_m1_r4_battle_start.jpg",
+   "sha256": "4836ea411e1abb8e6c167fd1ad9f80ee710b2436e6f4a4cf58565db3dd06efdd",
+   "after": "frames/f0551_m1_r5_deploy.jpg",
+   "after_sha256": "9afab5a9cd2f49000b7b2c570021b0dcf596a506cea54be6f9b3cbdb8ac28c6b",
+   "hp_before": 9,
+   "hp_after": 9,
+   "reject_reason": "charge_in_progress",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/1/6",
+   "session": "session_rec23",
+   "match_generation": 1,
+   "round": 6,
+   "frame": "frames/f0647_m1_r6_battle_start.jpg",
+   "sha256": "9fe18ec14eb1a6633985f2d8a84370a2c3cb61c95d15d0da7be395e5c78e82f1",
+   "after": "frames/f0669_m1_r7_unknown_unit.jpg",
+   "after_sha256": "319b671f9236fb5e532ebdc95515c9a8deb502ff6a5fcbf16a4100616bbf6336",
+   "hp_before": 2,
+   "hp_after": 2,
+   "reject_reason": "target_already_eliminated",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/2/2",
+   "session": "session_rec23",
+   "match_generation": 2,
+   "round": 2,
+   "frame": "frames/f0789_m2_r2_battle_start.jpg",
+   "sha256": "ee9779ceb66b060f85430cb5562b9424533e6d7e66dd737ae5116a97a79931b9",
+   "after": "frames/f0797_m2_r3_deploy.jpg",
+   "after_sha256": "e06891b4312ef92497622b70e1a9af483b4e83d9ca418df0954396895579a0ae",
+   "hp_before": 10,
+   "hp_after": 10,
+   "reject_reason": "charge_in_progress",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/2/6",
+   "session": "session_rec23",
+   "match_generation": 2,
+   "round": 6,
+   "frame": "frames/f0978_m2_r6_battle_start.jpg",
+   "sha256": "bcfba50d4302900f089919218a7564b609664f1f3633f950b58c16b975c44dc4",
+   "after": "frames/f1002_m2_r7_deploy.jpg",
+   "after_sha256": "214d0c1f6a98a050ee5789f70ee760676abd7c2c40761e4a93b016e49c03f1d5",
+   "hp_before": 1,
+   "hp_after": 1,
+   "reject_reason": "target_already_eliminated",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/5/1",
+   "session": "session_rec23",
+   "match_generation": 5,
+   "round": 1,
+   "frame": "frames/f1079_m5_r1_battle_start.jpg",
+   "sha256": "dbc93f9b00eccc88c489b4ce231d42c1fb93b02563175dbc524a79022d7e6fd8",
+   "after": "frames/f1092_m5_r2_deploy.jpg",
+   "after_sha256": "dfe6983210d8495b3599e9f57ecf163d815881ea6468c89f30b8bb2893a16ede",
+   "hp_before": 10,
+   "hp_after": 10,
+   "reject_reason": "charge_in_progress",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/6/5",
+   "session": "session_rec23",
+   "match_generation": 6,
+   "round": 5,
+   "frame": "frames/f1682_m6_r5_battle_start.jpg",
+   "sha256": "942f6c7ec34945d01be0f364a70faccc74b56f7d87cba213b35dae71cfbb76f7",
+   "after": "frames/f1692_m6_r6_deploy.jpg",
+   "after_sha256": "e51352e46f2e9c3776ffa393cd0ad26a3b4793acf5c403af4096c0d0c619c75b",
+   "hp_before": 10,
+   "hp_after": 10,
+   "reject_reason": "charge_in_progress",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/7/5",
+   "session": "session_rec23",
+   "match_generation": 7,
+   "round": 5,
+   "frame": "frames/f1969_m7_r5_battle_start.jpg",
+   "sha256": "82e21e66b9bb5536492f9e48741d36fdf95963d587ee4fa1a3836b59a23ae6a3",
+   "after": "frames/f1985_m7_r6_deploy.jpg",
+   "after_sha256": "865c7755fe5ff492a7b0ddb2e898ea1715a6c1f9e692f47c757c3078144863cf",
+   "hp_before": 1,
+   "hp_after": 1,
+   "reject_reason": "charge_in_progress",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/7/7",
+   "session": "session_rec23",
+   "match_generation": 7,
+   "round": 7,
+   "frame": "frames/f2098_m7_r7_battle_start.jpg",
+   "sha256": "be803dd047dad855c33d77407ce0a17657403b14acd5e8d926c744f304fd6b04",
+   "after": "frames/f2110_m7_r8_deploy.jpg",
+   "after_sha256": "f035ea21a20b5dad268f453c38409124ae6186daae369f92af067a030140c1a0",
+   "hp_before": 1,
+   "hp_after": 1,
+   "reject_reason": "frontline_occluded",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/9/6",
+   "session": "session_rec23",
+   "match_generation": 9,
+   "round": 6,
+   "frame": "frames/f2397_m9_r6_battle_start.jpg",
+   "sha256": "6914c53140c90d30862572e1ad7762ae0b551b0693960ee71a827902408d9648",
+   "after": "frames/f2405_m9_r7_deploy.jpg",
+   "after_sha256": "054597b50689f6280f96e0ec8df64f7a8184a6ca945ce157b3a71d1fc2c61d24",
+   "hp_before": 3,
+   "hp_after": 3,
+   "reject_reason": "target_already_eliminated",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/10/4",
+   "session": "session_rec23",
+   "match_generation": 10,
+   "round": 4,
+   "frame": "frames/f2647_m10_r4_battle_start.jpg",
+   "sha256": "669c1b5f3de023dbf72c373859a2229296943c49ed41bf81ca61b672780483ba",
+   "after": "frames/f2659_m10_r5_unknown_unit.jpg",
+   "after_sha256": "a717917ca528dd95b540eb8712cb00681f42eaf45185f1365bade717ba703328",
+   "hp_before": 7,
+   "hp_after": 7,
+   "reject_reason": "stale_scout_and_occluded_battle_start",
+   "notes": ""
+  },
+  {
+   "sample_id": "session_rec23/10/5",
+   "session": "session_rec23",
+   "match_generation": 10,
+   "round": 5,
+   "frame": "frames/f2704_m10_r5_battle_start.jpg",
+   "sha256": "29faf4edc56753f5aa8cfced89b8b249cdfb1e4cc37c20e163f2b1473f4778c9",
+   "after": "frames/f2714_m10_r6_unknown_unit.jpg",
+   "after_sha256": "0707ee0bb2f203e9f195e5f099d2ce72398ce17e938f5001a672f825d2f6a8ca",
+   "hp_before": 7,
+   "hp_after": 7,
+   "reject_reason": "target_already_eliminated",
+   "notes": ""
+  }
+ ]
+}
